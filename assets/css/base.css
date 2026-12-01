@@ -96,7 +96,7 @@ a:focus, button:focus, input:focus, select:focus, textarea:focus, summary:focus 
 .site-footer .btn--contorno { border-color: white; color: white; }
 .site-footer__newsletter-selo { margin: 0 0 8px; color: #FFD9A0; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
 .site-footer__newsletter .site-footer__titulo { max-width: 280px; }
-.site-footer__newsletter .newsletter__formulario { padding: 0; background: transparent; }
+.newsletter__abrir { font-family: "Poppins", Arial, sans-serif; }
 .newsletter__linha { display: grid; grid-template-columns: minmax(0, 1fr) 44px; align-items: stretch; min-height: 48px; border-radius: 6px; background: #DCEEFF; }
 .newsletter__campo-email { margin: 0; }
 .newsletter__label-visivel { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
@@ -105,8 +105,23 @@ a:focus, button:focus, input:focus, select:focus, textarea:focus, summary:focus 
 .newsletter__linha:focus-within { outline: 2px solid #FFD9A0; outline-offset: 2px; }
 .newsletter__enviar { align-self: start; width: 44px; height: 48px; padding: 0 8px 3px 0; border: 0; border-radius: 0 6px 6px 0; background: #DCEEFF; color: var(--azul-escuro); font-size: 28px; line-height: 1; cursor: pointer; }
 .newsletter__enviar:hover { background: #C6E2FA; }
-.site-footer .newsletter__formulario .form__retorno { margin: 8px 0 0; color: #A7F3D0; }
-.site-footer .newsletter__formulario .form__retorno:empty { display: none; }
+.site-modal { width: min(90vw, 640px); max-width: 640px; max-height: 90vh; overflow-y: auto; padding: 28px; border: 0; border-radius: 18px; background: white; color: var(--texto); box-shadow: 0 24px 70px rgba(0, 20, 40, .3); }
+.newsletter-modal { max-width: 480px; }
+.site-modal::backdrop { background: rgba(0, 35, 63, .72); backdrop-filter: blur(3px); }
+.site-modal[open] { animation: site-modal-abrir .2s ease-out; }
+.site-modal__cabecalho { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.site-modal__selo { margin: 0 0 8px; color: var(--azul); font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.site-modal__titulo { margin: 0 0 10px; color: var(--azul-escuro); font: 700 25px/1.2 "Poppins", Arial, sans-serif; }
+.site-modal__texto { margin: 0 0 20px; color: var(--cinza); }
+.site-modal__fechar { width: 40px; height: 40px; flex: 0 0 auto; border: 0; border-radius: 50%; background: #F1F5F9; color: var(--azul-escuro); font-size: 24px; line-height: 1; cursor: pointer; }
+.site-modal__fechar:hover { background: #DCEEFF; }
+.site-modal .form__retorno { margin: 8px 0 0; color: #087443; }
+.site-modal .form__retorno:empty { display: none; }
+.contato-modal .contato__formulario { padding: 0; border: 0; border-radius: 0; background: transparent; }
+@keyframes site-modal-abrir {
+  from { opacity: 0; transform: translateY(10px) scale(.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
 .logo--rodape { margin: 0 0 8px; color: white; }
 .logo--rodape .logo__nac { color: #FFD9A0; }
 address { font-style: normal; }
@@ -121,9 +136,16 @@ address { font-style: normal; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .site-modal[open] { animation: none; }
 }
 
 @media (min-width: 40em) {
   .site-footer__grade { display: flex; flex-wrap: wrap; gap: 24px; }
   .site-footer__marca, .site-footer__bloco { flex: 1 1 260px; }
+}
+
+@media (min-width: 36em) {
+  .contato-modal .contato__formulario { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; }
+  .contato-modal .contato__formulario > .campo:nth-child(9),
+  .contato-modal .contato__formulario > .form__retorno { grid-column: 1 / -1; }
 }

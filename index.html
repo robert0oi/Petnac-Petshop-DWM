@@ -41,7 +41,7 @@
               <ul>
                 <li><a href="#banho-tosa">Banho &amp; Tosa</a></li>
                 <li><a href="#veterinarios">Serviços veterinários</a></li>
-                <li><a href="#contato">Fale com a equipe</a></li>
+                <li><a href="#contato" aria-haspopup="dialog" aria-controls="contato-modal">Fale com a equipe</a></li>
               </ul>
             </details>
           </li>
@@ -58,7 +58,7 @@
           <li><a href="#sobre">Sobre nós</a></li>
           <li><a href="#avaliacoes">Avaliações</a></li>
         </ul>
-        <a class="btn btn--cta" href="#contato">Fale com a equipe</a>
+        <a class="btn btn--cta" href="#contato" aria-haspopup="dialog" aria-controls="contato-modal">Fale com a equipe</a>
       </nav>
     </div>
   </header>
@@ -135,19 +135,19 @@
             <p class="produto-card__categoria">Alimentação</p>
             <h3>Nutrição completa</h3>
             <p>Opções para filhotes, adultos e pets sênior, com orientação para escolher a dieta adequada.</p>
-            <a class="btn btn--contorno" href="#contato">Tirar dúvidas</a>
+            <a class="btn btn--contorno" href="#contato" aria-haspopup="dialog" aria-controls="contato-modal">Tirar dúvidas</a>
           </article>
           <article class="produto-card" id="brinquedos">
             <p class="produto-card__categoria">Brincar e explorar</p>
             <h3>Brinquedos e acessórios</h3>
             <p>Mordedores, brinquedos interativos, guias e coleiras para enriquecer os momentos juntos.</p>
-            <a class="btn btn--contorno" href="#contato">Tirar dúvidas</a>
+            <a class="btn btn--contorno" href="#contato" aria-haspopup="dialog" aria-controls="contato-modal">Tirar dúvidas</a>
           </article>
           <article class="produto-card">
             <p class="produto-card__categoria">Descanso</p>
             <h3>Camas e conforto</h3>
             <p>Caminhas, mantas e itens de cuidado selecionados para deixar cada cantinho mais acolhedor.</p>
-            <a class="btn btn--contorno" href="#contato">Tirar dúvidas</a>
+            <a class="btn btn--contorno" href="#contato" aria-haspopup="dialog" aria-controls="contato-modal">Tirar dúvidas</a>
           </article>
         </div>
       </div>
@@ -178,7 +178,7 @@
             </ul>
           </article>
         </div>
-        <a class="btn btn--primario" href="#contato">Consultar horários</a>
+        <a class="btn btn--primario" href="#contato" aria-haspopup="dialog" aria-controls="contato-modal">Consultar horários</a>
       </div>
     </section>
 
@@ -203,7 +203,7 @@
             <p>Acompanhamento periódico para apoiar uma vida ativa e saudável.</p>
           </article>
         </div>
-        <a class="btn btn--cta" href="#contato">Conversar com a equipe</a>
+        <a class="btn btn--cta" href="#contato" aria-haspopup="dialog" aria-controls="contato-modal">Conversar com a equipe</a>
       </div>
     </section>
 
@@ -383,76 +383,7 @@
           <p>Se preferir, ligue para <a href="tel:+551140042020">(11) 4004-2020</a>.</p>
         </div>
 
-        <form class="form contato__formulario" action="#" method="post" novalidate data-validar data-sucesso="Mensagem enviada. Respondemos em até 1 dia útil.">
-          <div class="campo">
-            <label for="contato-nome">Nome</label>
-            <input id="contato-nome" name="nome" type="text" autocomplete="name" required minlength="3">
-            <span class="campo__erro" data-erro></span>
-          </div>
-          <div class="campo">
-            <label for="contato-email">E-mail</label>
-            <input id="contato-email" name="email" type="email" autocomplete="email" required>
-            <span class="campo__erro" data-erro></span>
-          </div>
-          <div class="campo">
-            <label for="contato-telefone">Telefone</label>
-            <input id="contato-telefone" name="telefone" type="tel" autocomplete="tel" required>
-            <span class="campo__erro" data-erro></span>
-          </div>
-          <div class="campo">
-            <label for="contato-pet">Nome do pet</label>
-            <input id="contato-pet" name="pet" type="text" required minlength="2">
-            <span class="campo__erro" data-erro></span>
-          </div>
-          <div class="campo">
-            <label for="contato-tipo-pet">Tipo de pet (opcional)</label>
-            <select id="contato-tipo-pet" name="tipo-pet">
-              <option value="">Selecione</option>
-              <option value="cao">Cão</option>
-              <option value="gato">Gato</option>
-              <option value="outro">Outro</option>
-            </select>
-            <span class="campo__erro" data-erro></span>
-          </div>
-          <div class="campo">
-            <label for="contato-retorno">Como prefere receber retorno? (opcional)</label>
-            <select id="contato-retorno" name="canal-retorno">
-              <option value="">Sem preferência</option>
-              <option value="telefone">Telefone</option>
-              <option value="email">E-mail</option>
-              <option value="whatsapp">WhatsApp</option>
-            </select>
-            <span class="campo__erro" data-erro></span>
-          </div>
-          <div class="campo">
-            <label for="contato-horario">Melhor horário para retorno? (opcional)</label>
-            <select id="contato-horario" name="horario-retorno">
-              <option value="">Sem preferência</option>
-              <option value="manha">Manhã</option>
-              <option value="tarde">Tarde</option>
-              <option value="noite">Noite</option>
-            </select>
-            <span class="campo__erro" data-erro></span>
-          </div>
-          <div class="campo">
-            <label for="contato-assunto">Assunto</label>
-            <select id="contato-assunto" name="assunto" required>
-              <option value="">Como podemos ajudar?</option>
-              <option>Dúvidas sobre produtos</option>
-              <option>Banho e tosa</option>
-              <option>Consultas e vacinas</option>
-              <option>Outro assunto</option>
-            </select>
-            <span class="campo__erro" data-erro></span>
-          </div>
-          <div class="campo">
-            <label for="contato-mensagem">Mensagem</label>
-            <textarea id="contato-mensagem" name="mensagem" rows="4" required minlength="10"></textarea>
-            <span class="campo__erro" data-erro></span>
-          </div>
-          <button class="btn btn--cta" type="submit">Enviar mensagem</button>
-          <p class="form__retorno" role="status" data-retorno></p>
-        </form>
+        <button class="btn btn--cta contato__abrir" type="button" data-contato-abrir aria-haspopup="dialog" aria-controls="contato-modal">Conversar com a equipe</button>
       </div>
     </section>
 
@@ -465,17 +396,7 @@
       <section class="site-footer__bloco site-footer__newsletter" id="newsletter" aria-labelledby="titulo-newsletter">
         <p class="site-footer__newsletter-selo">Newsletter</p>
         <h2 class="site-footer__titulo" id="titulo-newsletter">Receba ofertas exclusivas no seu e-mail</h2>
-        <form class="form newsletter__formulario" action="#" method="post" novalidate data-validar data-sucesso="Inscrição feita. Confira seu e-mail.">
-          <div class="newsletter__linha">
-            <div class="campo newsletter__campo-email">
-              <label class="newsletter__label-visivel" for="news-email">E-mail</label>
-              <input id="news-email" name="email" type="email" autocomplete="email" placeholder="E-mail" required>
-              <span class="campo__erro" data-erro></span>
-            </div>
-            <button class="newsletter__enviar" type="submit" aria-label="Quero receber a newsletter"><span aria-hidden="true">&#8594;</span></button>
-          </div>
-          <p class="form__retorno" role="status" data-retorno></p>
-        </form>
+        <button class="btn btn--cta newsletter__abrir" type="button" data-newsletter-abrir aria-haspopup="dialog" aria-controls="newsletter-modal">Assinar newsletter</button>
       </section>
 
       <div class="site-footer__bloco">
@@ -536,5 +457,104 @@
       <a class="topo" href="#inicio">Voltar ao topo</a>
     </div>
   </footer>
+
+  <dialog class="site-modal contato-modal" id="contato-modal" aria-labelledby="contato-modal-titulo" aria-describedby="contato-modal-texto">
+    <div class="site-modal__cabecalho">
+      <p class="site-modal__selo">Atendimento PetNac</p>
+      <button class="site-modal__fechar" type="button" data-contato-fechar aria-label="Fechar janela">&times;</button>
+    </div>
+    <h2 class="site-modal__titulo" id="contato-modal-titulo">Fale com a gente</h2>
+    <p class="site-modal__texto" id="contato-modal-texto">Preencha os dados e nossa equipe responderá em até 1 dia útil.</p>
+    <form class="form contato__formulario" action="#" method="post" novalidate data-validar data-sucesso="Mensagem enviada. Respondemos em até 1 dia útil.">
+      <div class="campo">
+        <label for="contato-nome">Nome</label>
+        <input id="contato-nome" name="nome" type="text" autocomplete="name" required minlength="3">
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-email">E-mail</label>
+        <input id="contato-email" name="email" type="email" autocomplete="email" required>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-telefone">Telefone</label>
+        <input id="contato-telefone" name="telefone" type="tel" autocomplete="tel" required>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-pet">Nome do pet</label>
+        <input id="contato-pet" name="pet" type="text" required minlength="2">
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-tipo-pet">Tipo de pet (opcional)</label>
+        <select id="contato-tipo-pet" name="tipo-pet">
+          <option value="">Selecione</option>
+          <option value="cao">Cão</option>
+          <option value="gato">Gato</option>
+          <option value="outro">Outro</option>
+        </select>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-retorno">Como prefere receber retorno? (opcional)</label>
+        <select id="contato-retorno" name="canal-retorno">
+          <option value="">Sem preferência</option>
+          <option value="telefone">Telefone</option>
+          <option value="email">E-mail</option>
+          <option value="whatsapp">WhatsApp</option>
+        </select>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-horario">Melhor horário para retorno? (opcional)</label>
+        <select id="contato-horario" name="horario-retorno">
+          <option value="">Sem preferência</option>
+          <option value="manha">Manhã</option>
+          <option value="tarde">Tarde</option>
+          <option value="noite">Noite</option>
+        </select>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-assunto">Assunto</label>
+        <select id="contato-assunto" name="assunto" required>
+          <option value="">Como podemos ajudar?</option>
+          <option>Dúvidas sobre produtos</option>
+          <option>Banho e tosa</option>
+          <option>Consultas e vacinas</option>
+          <option>Outro assunto</option>
+        </select>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-mensagem">Mensagem</label>
+        <textarea id="contato-mensagem" name="mensagem" rows="4" required minlength="10"></textarea>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <button class="btn btn--cta" type="submit">Enviar mensagem</button>
+      <p class="form__retorno" role="status" data-retorno></p>
+    </form>
+  </dialog>
+
+  <dialog class="site-modal newsletter-modal" id="newsletter-modal" aria-labelledby="newsletter-modal-titulo" aria-describedby="newsletter-modal-texto">
+    <div class="site-modal__cabecalho">
+      <p class="site-modal__selo">Newsletter</p>
+      <button class="site-modal__fechar" type="button" data-newsletter-fechar aria-label="Fechar janela">&times;</button>
+    </div>
+    <h2 class="site-modal__titulo" id="newsletter-modal-titulo">Receba ofertas exclusivas</h2>
+    <p class="site-modal__texto" id="newsletter-modal-texto">Informe seu e-mail para receber novidades e ofertas da PetNac.</p>
+    <form class="form newsletter__formulario" action="#" method="post" novalidate data-validar data-sucesso="Inscrição feita. Confira seu e-mail.">
+      <div class="newsletter__linha">
+        <div class="campo newsletter__campo-email">
+          <label class="newsletter__label-visivel" for="news-email">E-mail</label>
+          <input id="news-email" name="email" type="email" autocomplete="email" placeholder="E-mail" required>
+          <span class="campo__erro" data-erro></span>
+        </div>
+        <button class="newsletter__enviar" type="submit" aria-label="Quero receber a newsletter"><span aria-hidden="true">&#8594;</span></button>
+      </div>
+      <p class="form__retorno" role="status" data-retorno></p>
+    </form>
+  </dialog>
 </body>
 </html>

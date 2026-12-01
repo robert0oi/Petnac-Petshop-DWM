@@ -131,7 +131,7 @@ section[id], article[id] { scroll-margin-top: 6rem; }
 .contato__intro .secao__titulo { color: var(--azul-escuro); }
 .contato__intro a { font-weight: 600; }
 .contato__selo { color: var(--azul); font-weight: 600; }
-.contato__formulario { padding: 20px; background: #F8FAFC; border: 1px solid var(--borda); border-radius: 12px; }
+.contato__abrir { justify-self: start; }
 @media (min-width: 36em) {
   .hero__titulo { font-size: 64px; }
   .atalhos__lista, .valores, .equipe { display: flex; flex-wrap: wrap; gap: 16px; }
@@ -152,6 +152,6 @@ section[id], article[id] { scroll-margin-top: 6rem; }
   .veterinarios__conteudo > .btn { justify-self: start; margin-top: 0; }
   .linha-tempo { display: flex; gap: 24px; padding: 16px 0 0; border-left: 0; border-top: 3px solid var(--laranja); }
   .linha-tempo li { flex: 1; }
-  .contato__grade { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 48px; }
+  .contato__grade { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 48px; }
   .contato__intro { margin-bottom: 0; }
 }
