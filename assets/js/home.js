@@ -1,12 +1,23 @@
 /* PetNac | home.js
    Funcionalidades da página inicial: carousel de ofertas, contadores animados
-   (Sobre nós) e filtro das avaliações. */
+   (Sobre nós), filtro e carousel das avaliações. */
 (function () {
   'use strict';
 
   var reduzirMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // 1. Carousel de ofertas
+  // 1. Fundos do hero
+  var fundosHero = document.querySelectorAll('.hero__fundo');
+  if (fundosHero.length > 1 && !reduzirMovimento) {
+    var fundoAtual = 0;
+    window.setInterval(function () {
+      fundosHero[fundoAtual].classList.remove('is-active');
+      fundoAtual = (fundoAtual + 1) % fundosHero.length;
+      fundosHero[fundoAtual].classList.add('is-active');
+    }, 3000);
+  }
+
+  // 2. Carousel de ofertas
   var carousel = document.querySelector('[data-carousel]');
   if (carousel) {
     var slides = carousel.querySelectorAll('.slide');
@@ -32,7 +43,7 @@
     });
   }
 
-  // 2. Contadores animados (começam quando a seção aparece na tela)
+  // 3. Contadores animados (começam quando a seção aparece na tela)
   var numeros = document.querySelectorAll('[data-contar]');
 
   function contar(elemento) {
@@ -57,19 +68,60 @@
     numeros.forEach(function (numero) { observador.observe(numero); });
   }
 
-  // 3. Filtro das avaliações (Todas, Produtos, Serviços)
+  // 4. Carrossel e filtro das avaliações (Todas, Produtos, Serviços)
   var botoes = document.querySelectorAll('.filtro');
   var cards = document.querySelectorAll('.avaliacao');
+  var controles = document.querySelector('[data-avaliacoes-controles]');
+  var anterior = document.querySelector('[data-avaliacoes-anterior]');
+  var proximo = document.querySelector('[data-avaliacoes-proximo]');
+  var status = document.querySelector('[data-avaliacoes-status]');
+  var filtroAtual = 'todos';
+  var paginaAtual = 0;
+
+  function atualizarAvaliacoes() {
+    var quantidadePorPagina = window.matchMedia('(min-width: 56em)').matches ? 3 :
+      (window.matchMedia('(min-width: 36em)').matches ? 2 : 1);
+    var filtradas = Array.prototype.filter.call(cards, function (card) {
+      return filtroAtual === 'todos' || card.getAttribute('data-tipo') === filtroAtual;
+    });
+    var ultimaPagina = Math.max(Math.ceil(filtradas.length / quantidadePorPagina) - 1, 0);
+    paginaAtual = Math.min(paginaAtual, ultimaPagina);
+
+    cards.forEach(function (card) { card.hidden = true; });
+    filtradas.slice(paginaAtual * quantidadePorPagina, (paginaAtual + 1) * quantidadePorPagina)
+      .forEach(function (card) { card.hidden = false; });
+
+    controles.hidden = filtradas.length <= quantidadePorPagina;
+    anterior.disabled = paginaAtual === 0;
+    proximo.disabled = paginaAtual >= ultimaPagina;
+    status.textContent = filtradas.length ?
+      'Mostrando ' + (paginaAtual * quantidadePorPagina + 1) + '-' +
+        Math.min((paginaAtual + 1) * quantidadePorPagina, filtradas.length) +
+        ' de ' + filtradas.length + ' avaliações' :
+      'Nenhuma avaliação encontrada.';
+  }
+
+  if (controles && anterior && proximo && status) {
+    atualizarAvaliacoes();
+    anterior.addEventListener('click', function () {
+      paginaAtual -= 1;
+      atualizarAvaliacoes();
+    });
+    proximo.addEventListener('click', function () {
+      paginaAtual += 1;
+      atualizarAvaliacoes();
+    });
+    window.addEventListener('resize', atualizarAvaliacoes);
+  }
 
   botoes.forEach(function (botao) {
     botao.addEventListener('click', function () {
-      var filtro = botao.getAttribute('data-filtro');
+      filtroAtual = botao.getAttribute('data-filtro');
+      paginaAtual = 0;
       botoes.forEach(function (outro) {
         outro.setAttribute('aria-pressed', outro === botao ? 'true' : 'false');
       });
-      cards.forEach(function (card) {
-        card.hidden = filtro !== 'todos' && card.getAttribute('data-tipo') !== filtro;
-      });
+      if (controles && anterior && proximo && status) { atualizarAvaliacoes(); }
     });
   });
 }());

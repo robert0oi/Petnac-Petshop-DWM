@@ -38,6 +38,13 @@
       });
     });
   });
+  document.addEventListener('click', function (evento) {
+    var alvo = evento.target;
+    if (!(alvo instanceof Element)) { return; }
+    submenus.forEach(function (atual) {
+      if (atual.open && !atual.contains(alvo)) { atual.open = false; }
+    });
+  });
 
   // Mapa: o iframe só é criado quando a pessoa clica (economiza dados)
   var mapa = document.querySelector('[data-mapa]');
