@@ -5,6 +5,7 @@
    - 56em: os mesmos blocos cabem em 3 ou 4 colunas com texto legível. */
 
 .secao__titulo { font-size: 28px; max-width: 700px; }
+section[id], article[id] { scroll-margin-top: 6rem; }
 
 /* Início */
 .hero { padding: 50px 0; background: var(--creme); }
@@ -33,6 +34,29 @@
 .carousel__seta { width: 44px; height: 44px; border: 2px solid var(--azul); border-radius: 50%; background: white; color: var(--azul); cursor: pointer; }
 .carousel__ponto { width: 14px; height: 14px; margin: 0 6px; border: 0; border-radius: 50%; background: var(--borda); cursor: pointer; }
 .carousel__ponto[aria-current="true"] { background: var(--azul); }
+
+/* Produtos, serviços e galerias */
+.secao__selo { margin-bottom: 4px; color: var(--azul); font-weight: 600; }
+.secao__intro { max-width: 680px; margin-bottom: 24px; color: var(--cinza); }
+.produtos, .servicos, .veterinarios, .galeria { padding: 44px 0; }
+.produtos { margin-top: 50px; background: white; }
+.produtos__grade, .servicos__grade, .veterinarios__grade, .galeria__grade { display: grid; gap: 16px; }
+.produto-card, .servico-card { padding: 20px; border: 1px solid var(--borda); border-radius: 12px; background: white; }
+.produto-card__categoria { margin: 0; color: var(--azul); font-size: 14px; font-weight: 600; }
+.produto-card h3, .servico-card h3 { margin-top: 8px; color: var(--azul-escuro); }
+.produto-card .btn { margin-top: 8px; }
+.servicos { background: #F8FAFC; }
+.servicos__grade { margin-bottom: 24px; }
+.servico-card li { position: relative; margin-top: 8px; padding-left: 20px; }
+.servico-card li::before { position: absolute; left: 0; color: var(--azul); content: "✓"; }
+.veterinarios { background: #EAF3FA; }
+.veterinarios__conteudo > .btn { margin-top: 24px; }
+.galeria { background: #F8FAFC; }
+.galeria--gatos { background: white; }
+.foto-card { overflow: hidden; margin: 0; border: 1px solid var(--borda); border-radius: 12px; background: white; }
+.foto-card img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.foto-card figcaption { padding: 12px 14px; font-size: 14px; }
+.galeria__credito { margin-bottom: 0; color: var(--cinza); font-size: 14px; text-align: right; }
 
 /* Sobre nós */
 .sobre { margin-top: 50px; padding: 40px 0; background: white; }
@@ -76,17 +100,35 @@
 .avaliacao__nota { margin: 0 0 8px; color: #9A5200; font-size: 18px; }
 .avaliacao__autor { margin: 0; font-size: 14px; color: var(--cinza); }
 
+/* Contato e newsletter */
+.contato { margin-top: 50px; padding: 40px 0; background: white; }
+.contato__intro { margin-bottom: 24px; color: var(--cinza); }
+.contato__intro .secao__titulo { color: var(--azul-escuro); }
+.contato__intro a { font-weight: 600; }
+.contato__selo { color: var(--azul); font-weight: 600; }
+.contato__formulario { padding: 20px; background: #F8FAFC; border: 1px solid var(--borda); border-radius: 12px; }
+.newsletter { padding: 40px 0; background: var(--creme); }
+.newsletter__conteudo { display: grid; gap: 20px; }
+.newsletter__formulario { padding: 20px; background: white; border-radius: 12px; }
+
 @media (min-width: 36em) {
   .hero__titulo { font-size: 64px; }
   .atalhos__lista, .valores, .equipe, .avaliacoes__grade { display: flex; flex-wrap: wrap; gap: 16px; }
   .atalhos__lista li, .valor, .pessoa, .avaliacao { flex: 1 1 calc(50% - 16px); margin-bottom: 0; }
   .slide { padding: 48px 40px; }
+  .produtos__grade, .servicos__grade, .veterinarios__grade, .galeria__grade { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (min-width: 56em) {
   .hero__titulo { font-size: 88px; }
   .atalhos__lista li { flex-basis: calc(25% - 16px); }
   .valor, .pessoa, .avaliacao { flex-basis: calc(33% - 16px); }
+  .produtos__grade, .veterinarios__grade { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .galeria__grade { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .veterinarios__conteudo { display: grid; grid-template-columns: 1fr 2fr; align-items: center; gap: 24px 48px; }
+  .veterinarios__conteudo > .btn { justify-self: start; margin-top: 0; }
   .linha-tempo { display: flex; gap: 24px; padding: 16px 0 0; border-left: 0; border-top: 3px solid var(--laranja); }
   .linha-tempo li { flex: 1; }
+  .contato__grade, .newsletter__conteudo { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 48px; }
+  .contato__intro { margin-bottom: 0; }
 }

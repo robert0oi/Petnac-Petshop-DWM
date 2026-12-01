@@ -85,8 +85,6 @@ a:focus, button:focus, input:focus, select:focus, textarea:focus, summary:focus 
 .site-footer a { color: #FFD9A0; }
 .site-footer__bloco, .site-footer__marca { margin-bottom: 32px; }
 .site-footer__titulo { font-size: 18px; color: white; }
-.site-footer .campo__erro { color: #FFB4AB; }
-.site-footer .form__retorno { color: #9BE3BE; }
 .site-footer .btn--contorno { border-color: white; color: white; }
 .logo--rodape { margin-bottom: 12px; color: white; }
 .logo--rodape .logo__nac { color: #FFD9A0; }

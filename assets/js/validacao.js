@@ -1,5 +1,5 @@
 /* PetNac | validacao.js
-   Valida formulários marcados com data-validar (contato e newsletter do rodapé).
+   Valida formulários marcados com data-validar (contato e newsletter).
    Eventos usados: blur, focus, change, input e submit. */
 (function () {
   'use strict';
