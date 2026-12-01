@@ -1,0 +1,92 @@
+/* PetNac | home.css
+   Estilos da página inicial (Início, Sobre nós e Avaliações).
+   Breakpoints (definidos pelo conteúdo):
+   - 36em: atalhos, valores, equipe e avaliações cabem em 2 colunas.
+   - 56em: os mesmos blocos cabem em 3 ou 4 colunas com texto legível. */
+
+.secao__titulo { font-size: 28px; max-width: 700px; }
+
+/* Início */
+.hero { padding: 50px 0; background: var(--creme); }
+.hero__selo { display: inline-block; padding: 4px 14px; border: 2px solid var(--azul); border-radius: 30px; background: white; font-size: 14px; }
+.hero__titulo { font-size: 44px; line-height: 1.1; color: var(--azul-escuro); }
+.hero__texto { max-width: 520px; font-size: 18px; color: var(--cinza); }
+.hero__acoes .btn { margin: 8px 8px 0 0; }
+
+/* Atalhos */
+.atalhos { padding-top: 40px; }
+.atalhos__titulo { font-size: 22px; }
+.atalho { display: block; margin-bottom: 12px; padding: 16px; background: white; border: 1px solid var(--borda); border-radius: 12px; color: var(--texto); text-decoration: none; }
+.atalho span { display: block; font-size: 14px; color: var(--cinza); }
+.atalho:hover { border-color: var(--azul); }
+
+/* Carousel */
+.carousel { margin-top: 40px; }
+.slide { display: none; padding: 32px 20px; border-radius: 12px; }
+.slide.is-active { display: block; }
+.slide--azul { background: var(--azul); color: white; }
+.slide--laranja { background: var(--laranja); color: var(--texto); }
+.slide--verde { background: #1F6F4A; color: white; }
+.slide h2 { font-size: 28px; }
+.slide__texto { max-width: 520px; }
+.carousel__controles { margin-top: 16px; text-align: center; }
+.carousel__seta { width: 44px; height: 44px; border: 2px solid var(--azul); border-radius: 50%; background: white; color: var(--azul); cursor: pointer; }
+.carousel__ponto { width: 14px; height: 14px; margin: 0 6px; border: 0; border-radius: 50%; background: var(--borda); cursor: pointer; }
+.carousel__ponto[aria-current="true"] { background: var(--azul); }
+
+/* Sobre nós */
+.sobre { margin-top: 50px; padding: 40px 0; background: white; }
+.sobre__intro { max-width: 680px; color: var(--cinza); }
+.sobre__subtitulo { margin-top: 36px; font-size: 22px; }
+
+.numeros { display: flex; justify-content: space-between; margin: 24px 0 0; padding: 16px 0; border-top: 1px solid var(--borda); border-bottom: 1px solid var(--borda); }
+.numeros div { display: flex; flex-direction: column; }
+.numeros dd { order: -1; margin: 0; font: 700 32px "Poppins", Arial, sans-serif; color: var(--azul); }
+.numeros dt { font-size: 14px; color: var(--cinza); }
+
+.linha-tempo { padding-left: 16px; border-left: 3px solid var(--laranja); }
+.linha-tempo li { margin-bottom: 16px; }
+.linha-tempo strong { font: 700 20px "Poppins", Arial, sans-serif; color: var(--azul); }
+.linha-tempo p { margin: 0; color: var(--cinza); }
+
+.valor { margin-bottom: 12px; padding: 16px; background: #F8FAFC; border-left: 4px solid var(--azul); }
+.valor h4 { margin: 0 0 6px; }
+.valor p { margin: 0; color: var(--cinza); }
+
+.pessoa { margin-bottom: 14px; }
+.pessoa__avatar { display: inline-block; width: 52px; height: 52px; margin-right: 12px; border-radius: 50%; background: var(--azul); color: white; font: 700 20px/52px "Poppins", Arial, sans-serif; text-align: center; vertical-align: middle; }
+.pessoa strong, .pessoa span:last-child { vertical-align: middle; }
+.pessoa span:last-child { color: var(--cinza); }
+
+/* Avaliações */
+.avaliacoes { padding-top: 50px; }
+.resumo__nota strong { font: 700 56px/1 "Poppins", Arial, sans-serif; color: var(--azul); }
+.resumo__nota span { display: block; color: var(--cinza); }
+.resumo__barras { max-width: 400px; margin-bottom: 24px; }
+.resumo__barras li { display: flex; align-items: center; gap: 12px; font-size: 14px; }
+.resumo__barras span { width: 80px; }
+.resumo__barras meter { flex: 1; }
+
+.filtros { margin-bottom: 20px; }
+.filtro { margin-right: 8px; padding: 8px 18px; border: 2px solid var(--azul); border-radius: 30px; background: white; color: var(--azul); font-weight: 600; cursor: pointer; }
+.filtro[aria-pressed="true"] { background: var(--azul); color: white; }
+
+.avaliacao { margin-bottom: 16px; padding: 20px; background: white; border: 1px solid var(--borda); border-radius: 12px; }
+.avaliacao[hidden] { display: none; }
+.avaliacao__nota { margin: 0 0 8px; color: #9A5200; font-size: 18px; }
+.avaliacao__autor { margin: 0; font-size: 14px; color: var(--cinza); }
+
+@media (min-width: 36em) {
+  .hero__titulo { font-size: 64px; }
+  .atalhos__lista, .valores, .equipe, .avaliacoes__grade { display: flex; flex-wrap: wrap; gap: 16px; }
+  .atalhos__lista li, .valor, .pessoa, .avaliacao { flex: 1 1 calc(50% - 16px); margin-bottom: 0; }
+  .slide { padding: 48px 40px; }
+}
+
+@media (min-width: 56em) {
+  .hero__titulo { font-size: 88px; }
+  .atalhos__lista li { flex-basis: calc(25% - 16px); }
+  .valor, .pessoa, .avaliacao { flex-basis: calc(33% - 16px); }
+  .linha-tempo { display: flex; gap: 24px; padding: 16px 0 0; border-left: 0; border-top: 3px solid var(--laranja); }
+  .linha-tempo li { flex: 1; }
+}

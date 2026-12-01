@@ -1,0 +1,101 @@
+/* PetNac | base.css
+   Estilos compartilhados: cores, texto, cabeçalho, botões, formulários e rodapé.
+   Mobile first: o CSS comum vale para o celular e as media queries só ampliam.
+   Breakpoints (definidos pelo conteúdo):
+   - 40em: os blocos do rodapé cabem em 2 colunas.
+   - 60em: o menu inteiro cabe em uma linha. */
+
+:root {
+  --azul: #004A8D;
+  --azul-escuro: #00355F;
+  --laranja: #F7941D;
+  --creme: #FFF4E0;
+  --texto: #1F2937;
+  --cinza: #4B5563;
+  --borda: #D6DEE8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--texto);
+  background: #F8FAFC;
+}
+
+h1, h2, h3, h4 { font-family: "Poppins", Arial, sans-serif; line-height: 1.2; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+img, iframe { max-width: 100%; }
+a { color: var(--azul); }
+a:focus, button:focus, input:focus, select:focus, textarea:focus, summary:focus { outline: 3px solid var(--laranja); }
+
+.container { width: 90%; max-width: 1100px; margin: 0 auto; }
+
+.skip-link { position: absolute; left: 1rem; top: -4rem; padding: .5rem 1rem; background: var(--azul); color: white; }
+.skip-link:focus { top: .5rem; }
+
+/* Botões */
+.btn {
+  display: inline-block; padding: 12px 24px; border: 2px solid transparent; border-radius: 30px;
+  font-family: "Poppins", Arial, sans-serif; font-weight: 600; text-align: center; text-decoration: none; cursor: pointer;
+}
+.btn--primario { background: var(--azul); color: white; }
+.btn--cta { background: var(--laranja); color: var(--texto); }
+.btn--contorno { background: transparent; border-color: var(--azul); color: var(--azul); }
+.btn:hover { opacity: .85; }
+
+/* Logo */
+.logo { display: inline-block; font: 700 24px "Poppins", Arial, sans-serif; color: var(--azul); text-decoration: none; }
+.logo__marca { display: inline-block; width: 36px; height: 36px; margin-right: 8px; border-radius: 50%; background: var(--laranja); color: var(--texto); font-size: 18px; line-height: 36px; text-align: center; }
+.logo__nac { color: #9A5200; }
+
+/* Cabeçalho */
+.site-header { position: sticky; top: 0; z-index: 10; background: white; border-bottom: 1px solid var(--borda); }
+.site-header__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: 12px 0; }
+.menu-toggle { padding: 8px 18px; border: 2px solid var(--azul); border-radius: 30px; background: white; color: var(--azul); font-weight: 600; cursor: pointer; }
+.site-nav { width: 100%; }
+.js .site-nav { display: none; }
+.js .site-nav.is-open { display: block; }
+.site-nav__list a, .site-nav__list summary { display: block; padding: 10px 4px; color: var(--texto); text-decoration: none; cursor: pointer; }
+.site-nav__sub ul { padding-left: 16px; }
+.site-nav .btn { margin: 8px 0; }
+
+@media (min-width: 60em) {
+  .menu-toggle { display: none; }
+  .site-nav, .js .site-nav { display: flex; align-items: center; width: auto; }
+  .site-nav__list { display: flex; margin-right: 16px; }
+  .site-nav__sub { position: relative; }
+  .site-nav__sub ul { position: absolute; min-width: 220px; padding: 8px; background: white; border: 1px solid var(--borda); }
+}
+
+/* Formulários */
+.campo { margin-bottom: 14px; }
+.campo label { display: block; margin-bottom: 4px; }
+.campo input, .campo select, .campo textarea { width: 100%; padding: 10px; border: 1px solid #8A97A8; border-radius: 8px; font: inherit; }
+.campo.is-invalido input, .campo.is-invalido select, .campo.is-invalido textarea { border-color: #B42318; }
+.campo__erro { display: block; min-height: 18px; font-size: 14px; color: #B42318; }
+.campo--check input { width: auto; }
+.campo--check label { display: inline; }
+.form__retorno { color: #2E9E6B; font-weight: 600; }
+
+/* Rodapé */
+.site-footer { margin-top: 60px; padding-top: 40px; background: var(--azul-escuro); color: #E6EDF5; }
+.site-footer a { color: #FFD9A0; }
+.site-footer__bloco, .site-footer__marca { margin-bottom: 32px; }
+.site-footer__titulo { font-size: 18px; color: white; }
+.site-footer .campo__erro { color: #FFB4AB; }
+.site-footer .form__retorno { color: #9BE3BE; }
+.site-footer .btn--contorno { border-color: white; color: white; }
+.logo--rodape { margin-bottom: 12px; color: white; }
+.logo--rodape .logo__nac { color: #FFD9A0; }
+address { font-style: normal; }
+.redes li { display: inline-block; margin-right: 16px; }
+.mapa iframe { width: 100%; height: 220px; border: 0; }
+.site-footer__base { padding: 20px 0; border-top: 1px solid #3D5F80; font-size: 14px; }
+
+@media (min-width: 40em) {
+  .site-footer__grade { display: flex; flex-wrap: wrap; gap: 32px; }
+  .site-footer__marca, .site-footer__bloco { flex: 1 1 280px; }
+}

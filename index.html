@@ -1,13 +1,307 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Página Inicial — PetNac</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PetNac | Petshop com carinho em cada detalhe</title>
+  <meta name="description" content="PetNac: rações, brinquedos, banho e tosa, veterinários e agendamento online para o seu pet.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Poppins:wght@600;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/validacao.js" defer></script>
+  <script src="assets/js/home.js" defer></script>
 </head>
 <body>
-    
-    
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a class="logo" href="index.html" aria-label="PetNac, página inicial">
+        <span class="logo__marca" aria-hidden="true">P</span>Pet<span class="logo__nac">Nac</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="site-nav" id="menu" aria-label="Principal">
+        <ul class="site-nav__list">
+          <li>
+            <details class="site-nav__sub">
+              <summary>Loja</summary>
+              <ul>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="racoes.html">Rações</a></li>
+                <li><a href="brinquedos-acessorios.html">Brinquedos e acessórios</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details class="site-nav__sub">
+              <summary>Serviços</summary>
+              <ul>
+                <li><a href="banho-tosa.html">Banho &amp; Tosa</a></li>
+                <li><a href="veterinarios.html">Serviços veterinários</a></li>
+                <li><a href="agendamento.html">Agendamento</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details class="site-nav__sub">
+              <summary>Galeria</summary>
+              <ul>
+                <li><a href="galeria-caes.html">Cães</a></li>
+                <li><a href="galeria-gatos.html">Gatos</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="blog.html">Blog &amp; Dicas</a></li>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#avaliacoes">Avaliações</a></li>
+        </ul>
+        <a class="btn btn--cta" href="agendamento.html">Agendar serviço</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- Seção 1: Início -->
+    <section class="hero" id="inicio" aria-labelledby="titulo-inicio">
+      <div class="container hero__conteudo">
+        <p class="hero__selo">Tudo para o seu melhor amigo</p>
+        <h1 class="hero__titulo" id="titulo-inicio">Carinho em cada detalhe.</h1>
+        <p class="hero__texto">Produtos e cuidados escolhidos para deixar a rotina do seu pet mais feliz, saudável e cheia de momentos especiais.</p>
+        <div class="hero__acoes">
+          <a class="btn btn--primario" href="produtos.html">Ver produtos</a>
+          <a class="btn btn--contorno" href="banho-tosa.html">Conhecer serviços</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container atalhos" aria-labelledby="titulo-atalhos">
+      <h2 class="atalhos__titulo" id="titulo-atalhos">O que o seu pet precisa hoje?</h2>
+      <ul class="atalhos__lista">
+        <li><a class="atalho" href="brinquedos-acessorios.html"><strong>Brinquedos</strong><span>Diversão garantida</span></a></li>
+        <li><a class="atalho" href="racoes.html"><strong>Alimentação</strong><span>Sabor e saúde</span></a></li>
+        <li><a class="atalho" href="brinquedos-acessorios.html#camas"><strong>Conforto</strong><span>Descanso gostoso</span></a></li>
+        <li><a class="atalho" href="brinquedos-acessorios.html#coleiras"><strong>Passeio</strong><span>Aventura segura</span></a></li>
+      </ul>
+    </section>
+
+    <section class="container carousel" data-carousel aria-roledescription="carrossel" aria-label="Ofertas da semana">
+      <div class="slide slide--azul is-active">
+        <div class="slide__texto">
+          <h2>Banho completo com 20% de desconto</h2>
+          <p>Cuidado, carinho e aquele cheirinho que todo mundo ama.</p>
+          <a class="btn btn--cta" href="agendamento.html">Quero aproveitar</a>
+        </div>
+      </div>
+      <div class="slide slide--laranja">
+        <div class="slide__texto">
+          <h2>Rações premium em até 3x sem juros</h2>
+          <p>Escolha por idade, porte e necessidade do seu pet.</p>
+          <a class="btn btn--primario" href="racoes.html">Ver rações</a>
+        </div>
+      </div>
+      <div class="slide slide--verde">
+        <div class="slide__texto">
+          <h2>Vacinas e consultas com hora marcada</h2>
+          <p>Equipe veterinária pronta para cuidar da saúde dele.</p>
+          <a class="btn btn--cta" href="veterinarios.html">Ver serviços</a>
+        </div>
+      </div>
+      <div class="carousel__controles">
+        <button class="carousel__seta" type="button" data-acao="anterior" aria-label="Oferta anterior">&#8592;</button>
+        <button class="carousel__ponto" type="button" aria-label="Oferta 1" aria-current="true"></button>
+        <button class="carousel__ponto" type="button" aria-label="Oferta 2" aria-current="false"></button>
+        <button class="carousel__ponto" type="button" aria-label="Oferta 3" aria-current="false"></button>
+        <button class="carousel__seta" type="button" data-acao="proximo" aria-label="Próxima oferta">&#8594;</button>
+      </div>
+    </section>
+
+    <!-- Seção 2: Sobre nós -->
+    <section class="sobre" id="sobre" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <h2 class="secao__titulo" id="titulo-sobre">Nossa história: acreditamos em cuidado com presença</h2>
+        <div class="sobre__intro">
+          <p>A PetNac nasceu da vontade de tornar cada visita ao petshop mais tranquila, acolhedora e transparente. Aqui, cada animal é recebido com respeito ao seu tempo e à sua personalidade.</p>
+          <p>Unimos curadoria responsável, serviços cuidadosos e orientação próxima para apoiar tutores em todas as fases da vida do pet.</p>
+        </div>
+
+        <dl class="numeros">
+          <div><dt>anos de história</dt><dd><span data-contar="8">8</span></dd></div>
+          <div><dt>especialistas</dt><dd><span data-contar="12">12</span></dd></div>
+          <div><dt>dos tutores recomendam</dt><dd><span data-contar="98">98</span>%</dd></div>
+        </dl>
+
+        <h3 class="sobre__subtitulo">Como chegamos até aqui</h3>
+        <ol class="linha-tempo">
+          <li><strong>2018</strong><p>Abrimos a primeira loja com foco em rações e acessórios selecionados.</p></li>
+          <li><strong>2021</strong><p>Inauguramos o espaço de banho e tosa, com atendimento sem pressa.</p></li>
+          <li><strong>2023</strong><p>Chegou a equipe veterinária, com consultas e vacinação.</p></li>
+          <li><strong>2026</strong><p>Lançamos o site, com agendamento online e dicas no blog.</p></li>
+        </ol>
+
+        <h3 class="sobre__subtitulo">Missão, visão e valores</h3>
+        <div class="valores">
+          <article class="valor"><h4>Missão</h4><p>Cuidar de cada pet com carinho, técnica e informação clara para o tutor.</p></article>
+          <article class="valor"><h4>Visão</h4><p>Ser a referência em bem-estar animal da nossa região.</p></article>
+          <article class="valor"><h4>Curadoria responsável</h4><p>Produtos escolhidos por qualidade, origem e bem-estar.</p></article>
+          <article class="valor"><h4>Equipe preparada</h4><p>Profissionais experientes e apaixonados pelo que fazem.</p></article>
+          <article class="valor"><h4>Ambiente tranquilo</h4><p>Espaços pensados para reduzir o estresse e acolher.</p></article>
+          <article class="valor"><h4>Atendimento próximo</h4><p>Orientação simples e personalizada para cada família.</p></article>
+        </div>
+
+        <h3 class="sobre__subtitulo">Quem cuida do seu pet</h3>
+        <ul class="equipe">
+          <li class="pessoa"><span class="pessoa__avatar" aria-hidden="true">H</span><strong>Helena Rocha</strong><span>Médica-veterinária</span></li>
+          <li class="pessoa"><span class="pessoa__avatar" aria-hidden="true">M</span><strong>Marcos Lima</strong><span>Tosador e groomer</span></li>
+          <li class="pessoa"><span class="pessoa__avatar" aria-hidden="true">J</span><strong>Júlia Alves</strong><span>Atendimento e vendas</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Seção 3: Avaliações -->
+    <section class="avaliacoes" id="avaliacoes" aria-labelledby="titulo-avaliacoes">
+      <div class="container">
+        <h2 class="secao__titulo" id="titulo-avaliacoes">O que dizem sobre nós</h2>
+
+        <div class="resumo">
+          <p class="resumo__nota"><strong>4,9</strong> de 5<span>2.140 avaliações</span></p>
+          <ul class="resumo__barras" aria-label="Distribuição das notas">
+            <li><span>5 estrelas</span><meter min="0" max="100" value="88">88%</meter></li>
+            <li><span>4 estrelas</span><meter min="0" max="100" value="9">9%</meter></li>
+            <li><span>3 estrelas</span><meter min="0" max="100" value="2">2%</meter></li>
+            <li><span>2 estrelas</span><meter min="0" max="100" value="1">1%</meter></li>
+            <li><span>1 estrela</span><meter min="0" max="100" value="0">0%</meter></li>
+          </ul>
+        </div>
+
+        <div class="filtros" role="group" aria-label="Filtrar avaliações">
+          <button class="filtro" type="button" data-filtro="todos" aria-pressed="true">Todas</button>
+          <button class="filtro" type="button" data-filtro="produto" aria-pressed="false">Produtos</button>
+          <button class="filtro" type="button" data-filtro="servico" aria-pressed="false">Serviços</button>
+        </div>
+
+        <div class="avaliacoes__grade">
+          <article class="avaliacao" data-tipo="servico">
+            <p class="avaliacao__nota" aria-label="Nota 5 de 5">★★★★★</p>
+            <p>“A equipe conhece a Lola pelo nome e sempre explica cada cuidado. É o lugar em que realmente confio.”</p>
+            <p class="avaliacao__autor"><strong>Marina</strong> sobre Banho &amp; Tosa</p>
+          </article>
+          <article class="avaliacao" data-tipo="produto">
+            <p class="avaliacao__nota" aria-label="Nota 5 de 5">★★★★★</p>
+            <p>“O Thor aceitou de primeira e o pelo está mais brilhante depois de duas semanas.”</p>
+            <p class="avaliacao__autor"><strong>Carlos</strong> sobre Ração Premium Cães Adultos 10 kg</p>
+          </article>
+          <article class="avaliacao" data-tipo="servico">
+            <p class="avaliacao__nota" aria-label="Nota 5 de 5">★★★★★</p>
+            <p>“Atendimento calmo. A veterinária explicou a vacinação passo a passo.”</p>
+            <p class="avaliacao__autor"><strong>Aline</strong> sobre Consulta veterinária</p>
+          </article>
+          <article class="avaliacao" data-tipo="produto">
+            <p class="avaliacao__nota" aria-label="Nota 4 de 5">★★★★☆</p>
+            <p>“Muito macia. Chegou um pouco menor do que eu esperava, mas o gato aprovou.”</p>
+            <p class="avaliacao__autor"><strong>Pedro</strong> sobre Cama Nuvem Conforto</p>
+          </article>
+          <article class="avaliacao" data-tipo="produto">
+            <p class="avaliacao__nota" aria-label="Nota 5 de 5">★★★★★</p>
+            <p>“Resistente de verdade. Meu cachorro destrói tudo e esse mordedor já está há meses com ele.”</p>
+            <p class="avaliacao__autor"><strong>Fernanda</strong> sobre Mordedor Kong</p>
+          </article>
+          <article class="avaliacao" data-tipo="servico">
+            <p class="avaliacao__nota" aria-label="Nota 4 de 5">★★★★☆</p>
+            <p>“A tosa ficou ótima. Só esperamos um pouco além do horário marcado.”</p>
+            <p class="avaliacao__autor"><strong>Rafael</strong> sobre Tosa especializada</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer" id="contato">
+    <div class="container site-footer__grade">
+
+      <div class="site-footer__marca">
+        <p class="logo logo--rodape"><span class="logo__marca" aria-hidden="true">P</span>Pet<span class="logo__nac">Nac</span></p>
+        <p>Cuidado de verdade para quem transforma qualquer casa em lar.</p>
+        <ul class="redes" aria-label="Redes sociais">
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__bloco">
+        <h2 class="site-footer__titulo">Visite a loja</h2>
+        <address>Rua das Patinhas, 120, Centro</address>
+        <p>Segunda a sábado, das 9h às 19h</p>
+        <p><a href="tel:+551140042020">(11) 4004-2020</a><br><a href="mailto:contato@petnac.com.br">contato@petnac.com.br</a></p>
+        <div class="mapa" data-mapa="https://www.openstreetmap.org/export/embed.html?bbox=-51.2300%2C-30.0450%2C-51.2100%2C-30.0250&amp;layer=mapnik&amp;marker=-30.0350%2C-51.2200">
+          <button class="btn btn--contorno" type="button">Ver mapa da loja</button>
+        </div>
+      </div>
+
+      <div class="site-footer__bloco">
+        <h2 class="site-footer__titulo">Fale com a gente</h2>
+        <form class="form" action="#" method="post" novalidate data-validar data-sucesso="Mensagem enviada. Respondemos em até 1 dia útil.">
+          <div class="campo">
+            <label for="contato-nome">Nome</label>
+            <input id="contato-nome" name="nome" type="text" autocomplete="name" required minlength="3">
+            <span class="campo__erro" data-erro></span>
+          </div>
+          <div class="campo">
+            <label for="contato-email">E-mail</label>
+            <input id="contato-email" name="email" type="email" autocomplete="email" required>
+            <span class="campo__erro" data-erro></span>
+          </div>
+          <div class="campo">
+            <label for="contato-assunto">Assunto</label>
+            <select id="contato-assunto" name="assunto" required>
+              <option value="">Como podemos ajudar?</option>
+              <option>Dúvidas sobre produtos</option>
+              <option>Banho e tosa</option>
+              <option>Consultas e vacinas</option>
+              <option>Outro assunto</option>
+            </select>
+            <span class="campo__erro" data-erro></span>
+          </div>
+          <div class="campo">
+            <label for="contato-mensagem">Mensagem</label>
+            <textarea id="contato-mensagem" name="mensagem" rows="4" required minlength="10"></textarea>
+            <span class="campo__erro" data-erro></span>
+          </div>
+          <button class="btn btn--cta" type="submit">Enviar mensagem</button>
+          <p class="form__retorno" role="status" data-retorno></p>
+        </form>
+      </div>
+
+      <div class="site-footer__bloco">
+        <h2 class="site-footer__titulo">Newsletter do blog</h2>
+        <p>Receba dicas de alimentação, saúde e cuidados no seu e-mail.</p>
+        <form class="form" action="#" method="post" novalidate data-validar data-sucesso="Inscrição feita. Confira seu e-mail.">
+          <div class="campo">
+            <label for="news-email">Seu e-mail</label>
+            <input id="news-email" name="email" type="email" autocomplete="email" required>
+            <span class="campo__erro" data-erro></span>
+          </div>
+          <div class="campo campo--check">
+            <input id="news-aceite" name="aceite" type="checkbox" required>
+            <label for="news-aceite">Aceito receber e-mails da PetNac</label>
+            <span class="campo__erro" data-erro></span>
+          </div>
+          <button class="btn btn--cta" type="submit">Quero receber</button>
+          <p class="form__retorno" role="status" data-retorno></p>
+        </form>
+      </div>
+    </div>
+
+    <div class="container site-footer__base">
+      <p>&copy; 2026 PetNac. Projeto acadêmico do Senac. Pet feliz, humano feliz.</p>
+      <a class="topo" href="#inicio">Voltar ao topo</a>
+    </div>
+  </footer>
 </body>
 </html>
