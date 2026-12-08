@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produtos | PetNac</title>
+  <meta name="description" content="Rações, brinquedos, camas e acessórios de passeio selecionados pela equipe PetNac.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Poppins:wght@600;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/paginas-internas.css">
+  <link rel="stylesheet" href="assets/css/produtos.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/produtos.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a class="logo" href="index.html" aria-label="PetNac, página inicial">
+        <span class="logo__marca" aria-hidden="true">P</span>Pet<span class="logo__nac">Nac</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="site-nav" id="menu" aria-label="Principal">
+        <ul class="site-nav__list">
+          <li>
+            <details class="site-nav__sub">
+              <summary>Loja</summary>
+              <ul>
+                <li><a href="produtos.html" aria-current="page">Produtos</a></li>
+                <li><a href="produtos.html#guia-racao">Guia de rações</a></li>
+                <li><a href="produtos.html#duvidas-produtos">Dúvidas frequentes</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details class="site-nav__sub">
+              <summary>Serviços</summary>
+              <ul>
+                <li><a href="servicos.html#banho-tosa">Banho &amp; Tosa</a></li>
+                <li><a href="servicos.html#veterinarios">Serviços veterinários</a></li>
+                <li><a href="servicos.html#agendar">Agendar horário</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details class="site-nav__sub">
+              <summary>Galeria</summary>
+              <ul>
+                <li><a href="index.html#galeria-caes">Cães</a></li>
+                <li><a href="index.html#galeria-gatos">Gatos</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="index.html#newsletter">Dicas &amp; newsletter</a></li>
+          <li><a href="index.html#sobre">Sobre nós</a></li>
+          <li><a href="index.html#avaliacoes">Avaliações</a></li>
+        </ul>
+        <a class="btn btn--cta" href="servicos.html#agendar">Agendar horário</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- Seção 1: Cabeçalho da página -->
+    <section class="pagina-topo" aria-labelledby="titulo-pagina">
+      <div class="container">
+        <nav class="migalhas" aria-label="Você está em">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="produtos.html" aria-current="page">Produtos</a></li>
+          </ol>
+        </nav>
+        <h1 class="pagina-topo__titulo" id="titulo-pagina">Produtos para uma rotina mais feliz</h1>
+        <p class="pagina-topo__texto">Alimentação, diversão, descanso e passeio escolhidos pela equipe PetNac para cada fase e porte.</p>
+      </div>
+    </section>
+
+    <!-- Seção 2: Vitrine de produtos (galeria de produtos + busca, filtro e ordenação) -->
+    <section class="secao" id="vitrine" aria-labelledby="titulo-vitrine">
+      <div class="container">
+        <p class="secao__selo">Escolhas PetNac</p>
+        <h2 class="secao__titulo" id="titulo-vitrine">Vitrine</h2>
+        <p class="secao__intro">Filtre por categoria, busque pelo nome ou ordene pelo preço. Para reservar um item, fale com a equipe.</p>
+
+        <!-- Os preços abaixo são fictícios, criados apenas para este trabalho acadêmico. -->
+        <div class="filtros" role="group" aria-label="Filtrar produtos por categoria">
+          <button class="filtro" type="button" data-categoria="todos" aria-pressed="true">Todos</button>
+          <button class="filtro" type="button" data-categoria="alimentacao" aria-pressed="false">Alimentação</button>
+          <button class="filtro" type="button" data-categoria="brinquedos" aria-pressed="false">Brinquedos</button>
+          <button class="filtro" type="button" data-categoria="conforto" aria-pressed="false">Conforto</button>
+          <button class="filtro" type="button" data-categoria="passeio" aria-pressed="false">Passeio</button>
+        </div>
+
+        <div class="ferramentas">
+          <div class="campo">
+            <label for="busca">Buscar produto</label>
+            <input type="search" id="busca" name="busca" placeholder="Ex.: ração, bolinha, manta" autocomplete="off">
+          </div>
+          <div class="campo">
+            <label for="ordem">Ordenar por</label>
+            <select id="ordem" name="ordem">
+              <option value="padrao">Destaques</option>
+              <option value="menor">Menor preço</option>
+              <option value="maior">Maior preço</option>
+              <option value="nome">Nome (A a Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="vitrine__status" id="vitrine-status" role="status" aria-live="polite">Mostrando 9 de 9 produtos.</p>
+
+        <div class="grade vitrine" id="vitrine-lista">
+          <article class="produto" data-categoria="alimentacao" data-preco="189.90" data-nome="Ração Premium Cães Adultos 10 kg">
+            <div class="produto__visual produto__visual--alimentacao"><p class="produto__categoria">Alimentação</p></div>
+            <div class="produto__corpo">
+              <h3>Ração Premium Cães Adultos 10 kg</h3>
+              <p class="produto__descricao">Fórmula completa para cães de porte médio e grande, com ingredientes selecionados.</p>
+              <p class="produto__preco">R$ 189,90 <small>em até 3x sem juros</small></p>
+              <a class="btn btn--contorno" href="index.html#contato">Tirar dúvidas</a>
+            </div>
+          </article>
+          <article class="produto" data-categoria="alimentacao" data-preco="79.90" data-nome="Ração Gatos Castrados 3 kg">
+            <div class="produto__visual produto__visual--alimentacao"><p class="produto__categoria">Alimentação</p></div>
+            <div class="produto__corpo">
+              <h3>Ração Gatos Castrados 3 kg</h3>
+              <p class="produto__descricao">Controle de peso e cuidado com a saúde urinária no dia a dia.</p>
+              <p class="produto__preco">R$ 79,90 <small>à vista</small></p>
+              <a class="btn btn--contorno" href="index.html#contato">Tirar dúvidas</a>
+            </div>
+          </article>
+          <article class="produto" data-categoria="alimentacao" data-preco="64.90" data-nome="Ração Filhotes Raças Pequenas 2 kg">
+            <div class="produto__visual produto__visual--alimentacao"><p class="produto__categoria">Alimentação</p></div>
+            <div class="produto__corpo">
+              <h3>Ração Filhotes Raças Pequenas 2 kg</h3>
+              <p class="produto__descricao">Grãos pequenos e nutrientes para apoiar o crescimento saudável.</p>
+              <p class="produto__preco">R$ 64,90 <small>à vista</small></p>
+              <a class="btn btn--contorno" href="index.html#contato">Tirar dúvidas</a>
+            </div>
+          </article>
+          <article class="produto" data-categoria="conforto" data-preco="129.90" data-nome="Cama Nuvem Conforto">
+            <div class="produto__visual produto__visual--conforto"><p class="produto__categoria">Conforto</p></div>
+            <div class="produto__corpo">
+              <h3>Cama Nuvem Conforto</h3>
+              <p class="produto__descricao">Enchimento macio, capa removível e fácil de lavar. Confira o tamanho antes de escolher.</p>
+              <p class="produto__preco">R$ 129,90 <small>em até 3x sem juros</small></p>
+              <a class="btn btn--contorno" href="index.html#contato">Tirar dúvidas</a>
+            </div>
+          </article>
+          <article class="produto" data-categoria="conforto" data-preco="59.90" data-nome="Manta Soft Pet">
+            <div class="produto__visual produto__visual--conforto"><p class="produto__categoria">Conforto</p></div>
+            <div class="produto__corpo">
+              <h3>Manta Soft Pet</h3>
+              <p class="produto__descricao">Tecido macio para sofás, caminhas e caixas de transporte.</p>
+              <p class="produto__preco">R$ 59,90 <small>à vista</small></p>
+              <a class="btn btn--contorno" href="index.html#contato">Tirar dúvidas</a>
+            </div>
+          </article>
+          <article class="produto" data-categoria="brinquedos" data-preco="24.90" data-nome="Mordedor Corda Resistente">
+            <div class="produto__visual produto__visual--brinquedos"><p class="produto__categoria">Brinquedos</p></div>
+            <div class="produto__corpo">
+              <h3>Mordedor Corda Resistente</h3>
+              <p class="produto__descricao">Ajuda a gastar energia e a cuidar dos dentes durante a brincadeira.</p>
+              <p class="produto__preco">R$ 24,90 <small>à vista</small></p>
+              <a class="btn btn--contorno" href="index.html#contato">Tirar dúvidas</a>
+            </div>
+          </article>
+          <article class="produto" data-categoria="brinquedos" data-preco="39.90" data-nome="Bolinha Interativa com Petisco">
+            <div class="produto__visual produto__visual--brinquedos"><p class="produto__categoria">Brinquedos</p></div>
+            <div class="produto__corpo">
+              <h3>Bolinha Interativa com Petisco</h3>
+              <p class="produto__descricao">Estimula o olfato e a atenção: o petisco sai aos poucos enquanto ele brinca.</p>
+              <p class="produto__preco">R$ 39,90 <small>à vista</small></p>
+              <a class="btn btn--contorno" href="index.html#contato">Tirar dúvidas</a>
+            </div>
+          </article>
+          <article class="produto" data-categoria="passeio" data-preco="69.90" data-nome="Guia e Coleira Passeio Seguro">
+            <div class="produto__visual produto__visual--passeio"><p class="produto__categoria">Passeio</p></div>
+            <div class="produto__corpo">
+              <h3>Guia e Coleira Passeio Seguro</h3>
+              <p class="produto__descricao">Conjunto ajustável com faixas refletivas para passeios no fim do dia.</p>
+              <p class="produto__preco">R$ 69,90 <small>à vista</small></p>
+              <a class="btn btn--contorno" href="index.html#contato">Tirar dúvidas</a>
+            </div>
+          </article>
+          <article class="produto" data-categoria="passeio" data-preco="89.90" data-nome="Peitoral Ajustável Anti-puxão">
+            <div class="produto__visual produto__visual--passeio"><p class="produto__categoria">Passeio</p></div>
+            <div class="produto__corpo">
+              <h3>Peitoral Ajustável Anti-puxão</h3>
+              <p class="produto__descricao">Distribui a pressão pelo corpo e facilita o passeio com cães que puxam a guia.</p>
+              <p class="produto__preco">R$ 89,90 <small>em até 3x sem juros</small></p>
+              <a class="btn btn--contorno" href="index.html#contato">Tirar dúvidas</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="vitrine__vazio" id="vitrine-vazio" hidden>Nenhum produto encontrado. Limpe a busca ou escolha outra categoria.</p>
+      </div>
+    </section>
+
+    <!-- Seção 3: Guia de rações (abas) -->
+    <section class="secao secao--branca" id="guia-racao" aria-labelledby="titulo-guia">
+      <div class="container">
+        <p class="secao__selo">Alimentação</p>
+        <h2 class="secao__titulo" id="titulo-guia">Como escolher a ração ideal</h2>
+        <p class="secao__intro">A fase da vida muda o que o seu pet precisa no prato. Veja o que observar em cada uma.</p>
+
+        <div class="abas" data-abas>
+          <div class="abas__lista" role="tablist" aria-label="Fase da vida do pet">
+            <button class="aba" type="button" role="tab" id="aba-filhote" aria-controls="painel-filhote" aria-selected="true">Filhotes</button>
+            <button class="aba" type="button" role="tab" id="aba-adulto" aria-controls="painel-adulto" aria-selected="false" tabindex="-1">Adultos</button>
+            <button class="aba" type="button" role="tab" id="aba-senior" aria-controls="painel-senior" aria-selected="false" tabindex="-1">Sênior</button>
+          </div>
+
+          <div class="abas__painel" role="tabpanel" id="painel-filhote" aria-labelledby="aba-filhote">
+            <h3>Filhotes</h3>
+            <ul>
+              <li>Mais proteínas e energia para sustentar o crescimento.</li>
+              <li>Grãos pequenos, fáceis de mastigar.</li>
+              <li>Troque a ração aos poucos, em cerca de uma semana.</li>
+            </ul>
+          </div>
+          <div class="abas__painel" role="tabpanel" id="painel-adulto" aria-labelledby="aba-adulto">
+            <h3>Adultos</h3>
+            <ul>
+              <li>Escolha pelo porte e pelo nível de atividade.</li>
+              <li>Pets castrados costumam pedir fórmulas com controle de peso.</li>
+              <li>Respeite a quantidade indicada na embalagem.</li>
+            </ul>
+          </div>
+          <div class="abas__painel" role="tabpanel" id="painel-senior" aria-labelledby="aba-senior">
+            <h3>Sênior</h3>
+            <ul>
+              <li>Fórmulas com nutrientes para articulações e digestão.</li>
+              <li>Atenção ao peso e à vontade de comer.</li>
+              <li>Converse com a veterinária antes de mudar a dieta.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 4: Diferenciais -->
+    <section class="secao" id="diferenciais" aria-labelledby="titulo-diferenciais">
+      <div class="container">
+        <h2 class="secao__titulo" id="titulo-diferenciais">Por que comprar na PetNac</h2>
+        <div class="grade grade--3">
+          <article class="cartao">
+            <h3>Curadoria responsável</h3>
+            <p>Escolhemos cada produto por qualidade, origem e bem-estar do animal.</p>
+          </article>
+          <article class="cartao">
+            <h3>Orientação próxima</h3>
+            <p>A equipe ajuda a escolher o produto certo para o porte e a idade do seu pet.</p>
+          </article>
+          <article class="cartao">
+            <h3>Troca facilitada</h3>
+            <p>Não serviu ou não agradou? Fale com a gente e resolvemos juntos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 5: Dúvidas frequentes (acordeão) -->
+    <section class="secao secao--azul" id="duvidas-produtos" aria-labelledby="titulo-duvidas">
+      <div class="container">
+        <h2 class="secao__titulo" id="titulo-duvidas">Dúvidas frequentes</h2>
+        <div class="acordeao">
+          <details>
+            <summary>Como faço para trocar a ração do meu pet?</summary>
+            <p>Misture a ração nova com a antiga, aumentando a proporção aos poucos durante cerca de sete dias. Assim você evita desconforto na digestão.</p>
+          </details>
+          <details>
+            <summary>Como escolho o tamanho da cama?</summary>
+            <p>Meça o pet deitado, do focinho à base da cauda, e escolha uma cama pelo menos 10 cm maior. Em caso de dúvida, nossa equipe ajuda.</p>
+          </details>
+          <details>
+            <summary>Posso reservar um produto antes de ir à loja?</summary>
+            <p>Sim. Use o botão &ldquo;Tirar dúvidas&rdquo; do produto e fale com a equipe para confirmar a disponibilidade.</p>
+          </details>
+          <details>
+            <summary>Quais são as formas de pagamento?</summary>
+            <p>Aceitamos Pix, débito e cartão de crédito, com parcelamento em até 3x sem juros nos itens indicados.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 6: Chamada final -->
+    <section class="chamada" aria-labelledby="titulo-chamada">
+      <div class="container chamada__conteudo">
+        <div>
+          <h2 id="titulo-chamada">Quer cuidar também do banho e da saúde?</h2>
+          <p>Veja os serviços e agende um horário online.</p>
+        </div>
+        <a class="btn btn--primario" href="servicos.html">Conhecer serviços</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé: se o rodapé do index.html tiver mais blocos (mapa, redes, newsletter), copie-o para cá. -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grade">
+        <div class="site-footer__marca">
+          <a class="logo logo--rodape" href="index.html" aria-label="PetNac, página inicial"><span class="logo__marca" aria-hidden="true">P</span>Pet<span class="logo__nac">Nac</span></a>
+          <p>Carinho em cada detalhe.</p>
+        </div>
+        <nav class="site-footer__bloco" aria-label="Rodapé">
+          <h2 class="site-footer__titulo">Navegue</h2>
+          <p><a href="produtos.html">Produtos</a></p>
+          <p><a href="servicos.html">Serviços</a></p>
+          <p><a href="index.html#sobre">Sobre nós</a></p>
+        </nav>
+      </div>
+      <div class="site-footer__base">
+        <p>&copy; 2026 PetNac. Projeto acadêmico, UNISENAC.</p>
+        <p>Imagens e textos de exemplo, com créditos no código-fonte.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

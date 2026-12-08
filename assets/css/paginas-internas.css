@@ -1,0 +1,72 @@
+/* PetNac | paginas-internas.css
+   Estilos compartilhados por produtos.html e servicos.html.
+   Depende das variáveis e componentes de base.css.
+   Mobile first: o CSS comum vale para o celular e as media queries só ampliam.
+   Breakpoints (definidos pelo conteúdo):
+   - 36em: cartões e passos cabem em 2 colunas.
+   - 56em: cartões cabem em 3 ou 4 colunas com texto legível. */
+
+section[id], article[id] { scroll-margin-top: 6rem; }
+
+/* Cabeçalho da página */
+.pagina-topo { padding: 36px 0 40px; background: linear-gradient(135deg, var(--azul-escuro), var(--azul)); color: white; }
+.pagina-topo__titulo { margin: 8px 0; font-size: 34px; color: white; }
+.pagina-topo__texto { max-width: 620px; margin: 0; color: #E6EDF5; font-size: 18px; }
+.migalhas ol { display: flex; flex-wrap: wrap; gap: 4px 8px; font-size: 14px; }
+.migalhas li + li::before { margin-right: 8px; content: "/"; color: #9FB8D1; }
+.migalhas a { color: #FFD9A0; }
+.migalhas [aria-current="page"] { color: white; }
+
+/* Títulos e textos de seção */
+.secao { padding: 44px 0; }
+.secao--branca { background: white; }
+.secao--azul { background: #EAF3FA; }
+.secao__selo { margin: 0 0 4px; color: var(--azul); font-weight: 600; }
+.secao__titulo { max-width: 700px; margin-top: 0; font-size: 28px; color: var(--azul-escuro); }
+.secao__intro { max-width: 680px; margin-bottom: 24px; color: var(--cinza); }
+.secao__acao { margin-top: 24px; }
+
+/* Grades e cartões */
+.grade { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.cartao { padding: 20px; border: 1px solid var(--borda); border-radius: 12px; background: white; }
+.cartao h3 { margin: 0 0 8px; color: var(--azul-escuro); font-size: 20px; }
+.cartao p { margin: 0 0 8px; color: var(--cinza); }
+.cartao ul { margin-top: 12px; }
+.cartao li { position: relative; margin-top: 8px; padding-left: 20px; }
+.cartao li::before { position: absolute; left: 0; color: var(--azul); content: "✓"; }
+
+/* Filtros (mesmo padrão da home) */
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.filtro { padding: 8px 18px; border: 2px solid var(--azul); border-radius: 30px; background: white; color: var(--azul); font: 600 1rem "Inter", Arial, sans-serif; cursor: pointer; }
+.filtro[aria-pressed="true"] { background: var(--azul); color: white; }
+.filtro:hover { opacity: .85; }
+
+/* Acordeão (details/summary) */
+.acordeao details { margin-bottom: 10px; border: 1px solid var(--borda); border-radius: 12px; background: white; }
+.acordeao summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; color: var(--azul-escuro); font-weight: 600; cursor: pointer; list-style: none; }
+.acordeao summary::-webkit-details-marker { display: none; }
+.acordeao summary::after { flex: 0 0 auto; width: 8px; height: 8px; border-right: 2px solid var(--azul); border-bottom: 2px solid var(--azul); content: ""; transform: rotate(45deg); transition: transform .2s ease; }
+.acordeao details[open] summary::after { transform: rotate(225deg); }
+.acordeao details[open] summary { border-bottom: 1px solid var(--borda); }
+.acordeao details p { margin: 0; padding: 14px 16px; color: var(--cinza); }
+
+/* Chamada final */
+.chamada { padding: 36px 0; background: var(--creme); }
+.chamada__conteudo { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+.chamada h2 { margin: 0; color: var(--azul-escuro); font-size: 24px; }
+.chamada p { margin: 0; color: var(--cinza); }
+
+@media (prefers-reduced-motion: reduce) {
+  .acordeao summary::after { transition: none; }
+}
+
+@media (min-width: 36em) {
+  .pagina-topo__titulo { font-size: 44px; }
+  .grade--2, .grade--3, .grade--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .chamada__conteudo { flex-direction: row; align-items: center; justify-content: space-between; }
+}
+
+@media (min-width: 56em) {
+  .grade--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .grade--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
