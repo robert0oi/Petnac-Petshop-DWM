@@ -602,6 +602,16 @@
         <span class="campo__erro" data-erro></span>
       </div>
       <div class="campo">
+        <label for="contato-data">Data desejada para atendimento (opcional)</label>
+        <input id="contato-data" name="data-atendimento" type="date" data-minimo-hoje>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-hora">Horário desejado (opcional)</label>
+        <input id="contato-hora" name="hora-atendimento" type="time" step="1800">
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
         <label for="contato-assunto">Assunto</label>
         <select id="contato-assunto" name="assunto" required>
           <option value="">Como podemos ajudar?</option>
@@ -612,7 +622,7 @@
         </select>
         <span class="campo__erro" data-erro></span>
       </div>
-      <div class="campo">
+      <div class="campo campo--largo">
         <label for="contato-mensagem">Mensagem</label>
         <textarea id="contato-mensagem" name="mensagem" rows="4" required minlength="10"></textarea>
         <span class="campo__erro" data-erro></span>

@@ -11,6 +11,8 @@
     }
     if (v.typeMismatch) { return 'Digite um e-mail válido, como nome@email.com.'; }
     if (v.tooShort) { return 'Escreva pelo menos ' + campo.minLength + ' caracteres.'; }
+    if (v.rangeUnderflow) { return 'Escolha uma data a partir de hoje.'; }
+    if (v.stepMismatch) { return 'Escolha um horário fechado ou de meia em meia hora.'; }
     return '';
   }
 

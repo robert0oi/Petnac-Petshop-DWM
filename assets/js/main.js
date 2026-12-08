@@ -94,6 +94,16 @@
     });
   }
 
+  // Campo de data: impede escolher um dia que já passou
+  var camposData = document.querySelectorAll('[data-minimo-hoje]');
+  if (camposData.length) {
+    var hoje = new Date();
+    var iso = hoje.getFullYear() + '-' +
+      String(hoje.getMonth() + 1).padStart(2, '0') + '-' +
+      String(hoje.getDate()).padStart(2, '0');
+    camposData.forEach(function (campo) { campo.setAttribute('min', iso); });
+  }
+
   // Mapa: o iframe só é criado quando a pessoa clica (economiza dados)
   var mapa = document.querySelector('[data-mapa]');
   if (mapa) {
