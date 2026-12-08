@@ -14,12 +14,14 @@
 /* Cartão de produto */
 .produto { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--borda); border-radius: 12px; background: white; }
 .produto[hidden] { display: none; }
-.produto__visual { display: flex; align-items: flex-end; min-height: 120px; padding: 12px; background: var(--azul); color: white; }
-.produto__visual--alimentacao { background: linear-gradient(135deg, #9A5200, var(--laranja)); color: var(--texto); }
-.produto__visual--brinquedos { background: linear-gradient(135deg, #1F6F4A, #3DA877); }
-.produto__visual--conforto { background: linear-gradient(135deg, var(--azul-escuro), var(--azul)); }
-.produto__visual--passeio { background: linear-gradient(135deg, #5B3F8C, #8A6BC4); }
-.produto__categoria { margin: 0; padding: 2px 10px; border-radius: 20px; background: rgba(255, 255, 255, .9); color: var(--texto); font-size: 13px; font-weight: 600; }
+.produto__visual { position: relative; display: flex; flex: 0 0 auto; height: 190px; align-items: center; justify-content: center; padding: 14px; background: white; border-bottom: 1px solid var(--borda); }
+.produto__visual img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; }
+/* A cor da categoria saiu do fundo e foi para a etiqueta, para a foto aparecer inteira. */
+.produto__categoria { position: absolute; left: 12px; bottom: 12px; margin: 0; padding: 3px 12px; border-radius: 20px; background: var(--azul); color: white; font-size: 13px; font-weight: 600; }
+.produto__visual--alimentacao .produto__categoria { background: linear-gradient(135deg, #9A5200, var(--laranja)); color: var(--texto); }
+.produto__visual--brinquedos .produto__categoria { background: linear-gradient(135deg, #1F6F4A, #3DA877); }
+.produto__visual--conforto .produto__categoria { background: linear-gradient(135deg, var(--azul-escuro), var(--azul)); }
+.produto__visual--passeio .produto__categoria { background: linear-gradient(135deg, #5B3F8C, #8A6BC4); }
 .produto__corpo { display: flex; flex: 1; flex-direction: column; padding: 16px; }
 .produto__corpo h3 { margin: 0 0 6px; color: var(--azul-escuro); font-size: 18px; }
 .produto__descricao { margin: 0 0 12px; color: var(--cinza); font-size: 15px; }
