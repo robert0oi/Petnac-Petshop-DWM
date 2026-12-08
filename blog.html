@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dicas e blog | PetNac</title>
+  <meta name="description" content="Dicas da equipe PetNac sobre alimentação, saúde, comportamento e cuidados com a pelagem do seu pet.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Poppins:wght@600;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/paginas-internas.css">
+  <link rel="stylesheet" href="assets/css/blog.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/blog.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a class="logo" href="index.html" aria-label="PetNac, página inicial">
+        <span class="logo__marca" aria-hidden="true">P</span>Pet<span class="logo__nac">Nac</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="site-nav" id="menu" aria-label="Principal">
+        <ul class="site-nav__list">
+          <li>
+            <details class="site-nav__sub">
+              <summary>Loja</summary>
+              <ul>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="produtos.html#guia-racao">Guia de rações</a></li>
+                <li><a href="produtos.html#duvidas-produtos">Dúvidas frequentes</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details class="site-nav__sub">
+              <summary>Serviços</summary>
+              <ul>
+                <li><a href="servicos.html#banho-tosa">Banho &amp; Tosa</a></li>
+                <li><a href="servicos.html#veterinarios">Serviços veterinários</a></li>
+                <li><a href="servicos.html#agendar">Agendar horário</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details class="site-nav__sub">
+              <summary>Galeria</summary>
+              <ul>
+                <li><a href="index.html#galeria-caes">Cães</a></li>
+                <li><a href="index.html#galeria-gatos">Gatos</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="blog.html" aria-current="page">Dicas &amp; newsletter</a></li>
+          <li><a href="index.html#sobre">Sobre nós</a></li>
+          <li><a href="index.html#avaliacoes">Avaliações</a></li>
+        </ul>
+        <a class="btn btn--cta" href="servicos.html#agendar">Agendar horário</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- Seção 1: Cabeçalho da página -->
+    <section class="pagina-topo" aria-labelledby="titulo-pagina">
+      <div class="container">
+        <nav class="migalhas" aria-label="Você está em">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="blog.html" aria-current="page">Dicas</a></li>
+          </ol>
+        </nav>
+        <h1 class="pagina-topo__titulo" id="titulo-pagina">Dicas para cuidar bem do seu pet</h1>
+        <p class="pagina-topo__texto">Orientações simples da equipe PetNac sobre alimentação, saúde, comportamento e pelagem.</p>
+      </div>
+    </section>
+
+    <!-- Seção 2: Dica em destaque -->
+    <section class="secao" id="destaque" aria-labelledby="titulo-destaque">
+      <div class="container">
+        <p class="secao__selo">Leitura da semana</p>
+        <h2 class="secao__titulo" id="titulo-destaque">Em destaque</h2>
+        <article class="destaque">
+          <div class="destaque__visual" aria-hidden="true"></div>
+          <div class="destaque__corpo">
+            <p class="meta"><span class="meta__categoria">Saúde</span> <time datetime="2026-11-20">20 nov 2026</time> <span>6 min de leitura</span></p>
+            <h3>Check-up anual: por que ele vale a pena</h3>
+            <p>Uma consulta de rotina permite identificar problemas cedo, revisar vacinas e ajustar a alimentação à fase da vida do seu pet. Mesmo quando tudo parece bem, a avaliação periódica faz diferença.</p>
+            <a class="btn btn--primario" href="servicos.html#agendar">Agendar consulta</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Seção 3: Lista de dicas (filtro, busca e carregar mais) -->
+    <section class="secao secao--branca" id="dicas" aria-labelledby="titulo-dicas">
+      <div class="container">
+        <h2 class="secao__titulo" id="titulo-dicas">Todas as dicas</h2>
+        <!-- Textos de exemplo criados para este trabalho acadêmico. -->
+
+        <div class="filtros" role="group" aria-label="Filtrar dicas por categoria">
+          <button class="filtro" type="button" data-categoria="todos" aria-pressed="true">Todas</button>
+          <button class="filtro" type="button" data-categoria="alimentacao" aria-pressed="false">Alimentação</button>
+          <button class="filtro" type="button" data-categoria="saude" aria-pressed="false">Saúde</button>
+          <button class="filtro" type="button" data-categoria="comportamento" aria-pressed="false">Comportamento</button>
+          <button class="filtro" type="button" data-categoria="banho" aria-pressed="false">Banho e tosa</button>
+        </div>
+
+        <div class="ferramentas">
+          <div class="campo">
+            <label for="busca-blog">Buscar dica</label>
+            <input type="search" id="busca-blog" name="busca" placeholder="Ex.: vacina, ração, passeio" autocomplete="off">
+          </div>
+        </div>
+
+        <p class="blog__status" id="blog-status" role="status" aria-live="polite"></p>
+
+        <div class="grade blog__lista" id="blog-lista">
+          <article class="post" data-categoria="alimentacao" data-titulo="Como trocar a ração sem causar desconforto">
+            <div class="post__visual post__visual--alimentacao" aria-hidden="true"></div>
+            <div class="post__corpo">
+              <p class="meta"><span class="meta__categoria">Alimentação</span> <time datetime="2026-11-12">12 nov 2026</time> <span>4 min de leitura</span></p>
+              <h3>Como trocar a ração sem causar desconforto</h3>
+              <p class="post__resumo">Uma troca gradual evita diarreia e recusa do alimento.</p>
+              <div class="post__texto" id="post-1" hidden>
+                <p>Misture a ração nova à antiga, aumentando a proporção a cada dois dias, durante cerca de uma semana.</p>
+                <p>Se aparecerem vômitos ou fezes moles, volte uma etapa e converse com a veterinária.</p>
+              </div>
+              <button class="post__mais" type="button" aria-expanded="false" aria-controls="post-1">Ler dica</button>
+            </div>
+          </article>
+          <article class="post" data-categoria="saude" data-titulo="Calendário de vacinação: o que revisar a cada ano">
+            <div class="post__visual post__visual--saude" aria-hidden="true"></div>
+            <div class="post__corpo">
+              <p class="meta"><span class="meta__categoria">Saúde</span> <time datetime="2026-11-05">05 nov 2026</time> <span>5 min de leitura</span></p>
+              <h3>Calendário de vacinação: o que revisar a cada ano</h3>
+              <p class="post__resumo">Manter a carteira em dia protege o pet e a família.</p>
+              <div class="post__texto" id="post-2" hidden>
+                <p>Filhotes seguem um esquema de várias doses nas primeiras semanas. Adultos precisam de reforços anuais.</p>
+                <p>Leve sempre a carteira de vacinação na consulta para a veterinária planejar os próximos reforços.</p>
+              </div>
+              <button class="post__mais" type="button" aria-expanded="false" aria-controls="post-2">Ler dica</button>
+            </div>
+          </article>
+          <article class="post" data-categoria="comportamento" data-titulo="Passeio sem puxão: 3 ajustes que ajudam">
+            <div class="post__visual post__visual--comportamento" aria-hidden="true"></div>
+            <div class="post__corpo">
+              <p class="meta"><span class="meta__categoria">Comportamento</span> <time datetime="2026-10-29">29 out 2026</time> <span>3 min de leitura</span></p>
+              <h3>Passeio sem puxão: 3 ajustes que ajudam</h3>
+              <p class="post__resumo">Pequenas mudanças deixam o passeio mais calmo para os dois.</p>
+              <div class="post__texto" id="post-3" hidden>
+                <p>Use um peitoral bem ajustado e uma guia de comprimento fixo.</p>
+                <p>Pare quando ele puxar e siga só quando a guia afrouxar. Premie o passo ao seu lado.</p>
+              </div>
+              <button class="post__mais" type="button" aria-expanded="false" aria-controls="post-3">Ler dica</button>
+            </div>
+          </article>
+          <article class="post" data-categoria="banho" data-titulo="Com que frequência dar banho no seu pet?">
+            <div class="post__visual post__visual--banho" aria-hidden="true"></div>
+            <div class="post__corpo">
+              <p class="meta"><span class="meta__categoria">Banho e tosa</span> <time datetime="2026-10-22">22 out 2026</time> <span>4 min de leitura</span></p>
+              <h3>Com que frequência dar banho no seu pet?</h3>
+              <p class="post__resumo">A resposta depende da pelagem, da rotina e da pele do animal.</p>
+              <div class="post__texto" id="post-4" hidden>
+                <p>Cães costumam tomar banho a cada duas a quatro semanas. Gatos raramente precisam, salvo orientação veterinária.</p>
+                <p>Escove os pelos com frequência para reduzir nós e a necessidade de banhos.</p>
+              </div>
+              <button class="post__mais" type="button" aria-expanded="false" aria-controls="post-4">Ler dica</button>
+            </div>
+          </article>
+          <article class="post" data-categoria="saude" data-titulo="Sinais de que seu pet precisa de consulta">
+            <div class="post__visual post__visual--saude" aria-hidden="true"></div>
+            <div class="post__corpo">
+              <p class="meta"><span class="meta__categoria">Saúde</span> <time datetime="2026-10-15">15 out 2026</time> <span>4 min de leitura</span></p>
+              <h3>Sinais de que seu pet precisa de consulta</h3>
+              <p class="post__resumo">Alguns sinais pedem atenção antes que o problema piore.</p>
+              <div class="post__texto" id="post-5" hidden>
+                <p>Mudanças no apetite, na sede, no sono ou no comportamento merecem uma conversa com a veterinária.</p>
+                <p>Em caso de vômitos repetidos, dificuldade de respirar ou dor intensa, procure atendimento imediatamente.</p>
+              </div>
+              <button class="post__mais" type="button" aria-expanded="false" aria-controls="post-5">Ler dica</button>
+            </div>
+          </article>
+          <article class="post" data-categoria="comportamento" data-titulo="Brincadeiras para gatos que moram em apartamento">
+            <div class="post__visual post__visual--comportamento" aria-hidden="true"></div>
+            <div class="post__corpo">
+              <p class="meta"><span class="meta__categoria">Comportamento</span> <time datetime="2026-10-08">08 out 2026</time> <span>3 min de leitura</span></p>
+              <h3>Brincadeiras para gatos que moram em apartamento</h3>
+              <p class="post__resumo">Estímulo diário reduz o tédio e o estresse.</p>
+              <div class="post__texto" id="post-6" hidden>
+                <p>Varinhas com penas, bolinhas e caixas de papelão estimulam o instinto de caça.</p>
+                <p>Brinque em sessões curtas, duas ou três vezes ao dia, e termine com um petisco.</p>
+              </div>
+              <button class="post__mais" type="button" aria-expanded="false" aria-controls="post-6">Ler dica</button>
+            </div>
+          </article>
+          <article class="post" data-categoria="alimentacao" data-titulo="Como ler o rótulo da ração">
+            <div class="post__visual post__visual--alimentacao" aria-hidden="true"></div>
+            <div class="post__corpo">
+              <p class="meta"><span class="meta__categoria">Alimentação</span> <time datetime="2026-10-01">01 out 2026</time> <span>5 min de leitura</span></p>
+              <h3>Como ler o rótulo da ração</h3>
+              <p class="post__resumo">Saber o que procurar ajuda a comparar produtos.</p>
+              <div class="post__texto" id="post-7" hidden>
+                <p>Veja a fase da vida indicada, a composição e a tabela de quantidade diária por peso.</p>
+                <p>Os ingredientes aparecem em ordem decrescente de quantidade. Em dúvida, peça orientação à equipe.</p>
+              </div>
+              <button class="post__mais" type="button" aria-expanded="false" aria-controls="post-7">Ler dica</button>
+            </div>
+          </article>
+          <article class="post" data-categoria="banho" data-titulo="Cuidados com a pelagem no calor">
+            <div class="post__visual post__visual--banho" aria-hidden="true"></div>
+            <div class="post__corpo">
+              <p class="meta"><span class="meta__categoria">Banho e tosa</span> <time datetime="2026-09-24">24 set 2026</time> <span>3 min de leitura</span></p>
+              <h3>Cuidados com a pelagem no calor</h3>
+              <p class="post__resumo">No verão, alguns cuidados evitam desconforto.</p>
+              <div class="post__texto" id="post-8" hidden>
+                <p>Escove com frequência para eliminar o pelo morto e deixar a pele respirar.</p>
+                <p>Evite tosar rente raças de pelagem dupla sem orientação do tosador: o pelo também protege do sol.</p>
+              </div>
+              <button class="post__mais" type="button" aria-expanded="false" aria-controls="post-8">Ler dica</button>
+            </div>
+          </article>
+        </div>
+
+        <p class="blog__vazio" id="blog-vazio" hidden>Nenhuma dica encontrada. Limpe a busca ou escolha outra categoria.</p>
+        <p class="blog__mais" id="blog-mais" hidden><button class="btn btn--contorno" type="button" id="blog-mais-botao">Ver mais dicas</button></p>
+      </div>
+    </section>
+
+    <!-- Seção 4: Newsletter -->
+    <section class="secao" id="newsletter" aria-labelledby="titulo-newsletter">
+      <div class="container">
+        <div class="newsletter-bloco">
+          <div>
+            <h2 id="titulo-newsletter">Receba dicas no seu e-mail</h2>
+            <p>Uma mensagem por mês com cuidados, novidades e ofertas da PetNac. Você pode sair quando quiser.</p>
+          </div>
+          <form id="form-newsletter" action="#" method="post" novalidate>
+            <div class="campo">
+              <label for="nl-nome">Seu nome *</label>
+              <input type="text" id="nl-nome" name="nome" autocomplete="name" required aria-describedby="nl-nome-erro">
+              <span class="campo__erro" id="nl-nome-erro"></span>
+            </div>
+            <div class="campo">
+              <label for="nl-email">E-mail *</label>
+              <input type="email" id="nl-email" name="email" autocomplete="email" required aria-describedby="nl-email-erro">
+              <span class="campo__erro" id="nl-email-erro"></span>
+            </div>
+            <div class="campo">
+              <label for="nl-interesse">Quero receber dicas sobre</label>
+              <select id="nl-interesse" name="interesse">
+                <option value="tudo">Tudo um pouco</option>
+                <option value="caes">Cães</option>
+                <option value="gatos">Gatos</option>
+              </select>
+            </div>
+            <button class="btn btn--cta" type="submit">Quero receber</button>
+            <p class="form__retorno" id="nl-retorno" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 5: Chamada final -->
+    <section class="chamada" aria-labelledby="titulo-chamada">
+      <div class="container chamada__conteudo">
+        <div>
+          <h2 id="titulo-chamada">Ficou com alguma dúvida?</h2>
+          <p>A equipe veterinária pode orientar o seu caso em uma consulta.</p>
+        </div>
+        <a class="btn btn--primario" href="servicos.html#agendar">Agendar horário</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé: se o rodapé do index.html tiver mais blocos (mapa, redes), copie-o para cá. -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grade">
+        <div class="site-footer__marca">
+          <a class="logo logo--rodape" href="index.html" aria-label="PetNac, página inicial"><span class="logo__marca" aria-hidden="true">P</span>Pet<span class="logo__nac">Nac</span></a>
+          <p>Carinho em cada detalhe.</p>
+        </div>
+        <nav class="site-footer__bloco" aria-label="Rodapé">
+          <h2 class="site-footer__titulo">Navegue</h2>
+          <p><a href="produtos.html">Produtos</a></p>
+          <p><a href="servicos.html">Serviços</a></p>
+          <p><a href="blog.html">Dicas</a></p>
+          <p><a href="index.html#sobre">Sobre nós</a></p>
+        </nav>
+      </div>
+      <div class="site-footer__base">
+        <p>&copy; 2026 PetNac. Projeto acadêmico, UNISENAC.</p>
+        <p>Imagens e textos de exemplo, com créditos no código-fonte.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
