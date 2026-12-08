@@ -44,7 +44,6 @@ section[id], article[id] { scroll-margin-top: 6rem; }
 /* Acordeão (details/summary) */
 .acordeao details { margin-bottom: 10px; border: 1px solid var(--borda); border-radius: 12px; background: white; }
 .acordeao summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; color: var(--azul-escuro); font-weight: 600; cursor: pointer; list-style: none; }
-.acordeao summary::-webkit-details-marker { display: none; }
 .acordeao summary::after { flex: 0 0 auto; width: 8px; height: 8px; border-right: 2px solid var(--azul); border-bottom: 2px solid var(--azul); content: ""; transform: rotate(45deg); transition: transform .2s ease; }
 .acordeao details[open] summary::after { transform: rotate(225deg); }
 .acordeao details[open] summary { border-bottom: 1px solid var(--borda); }

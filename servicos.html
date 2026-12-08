@@ -1,373 +1,577 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Serviços | PetNac</title>
-  <meta name="description" content="Banho e tosa, consultas, vacinação e agendamento online na PetNac.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Poppins:wght@600;700&amp;display=swap">
-  <link rel="stylesheet" href="assets/css/base.css">
-  <link rel="stylesheet" href="assets/css/paginas-internas.css">
-  <link rel="stylesheet" href="assets/css/servicos.css">
-  <script src="assets/js/main.js" defer></script>
-  <script src="assets/js/servicos.js" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Serviços | PetNac</title>
+    <meta name="description" content="Banho e tosa, consultas, vacinação e agendamento online na PetNac.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Poppins:wght@600;700&amp;display=swap">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/paginas-internas.css">
+    <link rel="stylesheet" href="assets/css/servicos.css">
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/validacao.js" defer></script>
+    <script src="assets/js/servicos.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="site-header">
-    <div class="container site-header__bar">
-      <a class="logo" href="index.html" aria-label="PetNac, página inicial">
-        <span class="logo__marca" aria-hidden="true">P</span>Pet<span class="logo__nac">Nac</span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-      <nav class="site-nav" id="menu" aria-label="Principal">
-        <ul class="site-nav__list">
-          <li>
-            <details class="site-nav__sub">
-              <summary>Loja</summary>
-              <ul>
-                <li><a href="produtos.html">Produtos</a></li>
-                <li><a href="produtos.html#guia-racao">Guia de rações</a></li>
-                <li><a href="produtos.html#duvidas-produtos">Dúvidas frequentes</a></li>
-              </ul>
-            </details>
-          </li>
-          <li>
-            <details class="site-nav__sub">
-              <summary>Serviços</summary>
-              <ul>
-                <li><a href="servicos.html#banho-tosa" aria-current="page">Banho &amp; Tosa</a></li>
-                <li><a href="servicos.html#veterinarios">Serviços veterinários</a></li>
-                <li><a href="servicos.html#agendar">Agendar horário</a></li>
-              </ul>
-            </details>
-          </li>
-          <li>
-            <details class="site-nav__sub">
-              <summary>Galeria</summary>
-              <ul>
-                <li><a href="index.html#galeria-caes">Cães</a></li>
-                <li><a href="index.html#galeria-gatos">Gatos</a></li>
-              </ul>
-            </details>
-          </li>
-          <li><a href="index.html#newsletter">Dicas &amp; newsletter</a></li>
-          <li><a href="index.html#sobre">Sobre nós</a></li>
-          <li><a href="index.html#avaliacoes">Avaliações</a></li>
-        </ul>
-        <a class="btn btn--cta" href="#agendar">Agendar horário</a>
-      </nav>
-    </div>
-  </header>
+    <header class="site-header">
+      <div class="container site-header__bar">
+        <a class="logo" href="index.html" aria-label="PetNac, página inicial">
+          <span class="logo__marca" aria-hidden="true">P</span>Pet<span class="logo__nac">Nac</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav class="site-nav" id="menu" aria-label="Principal">
+          <ul class="site-nav__list">
+            <li>
+              <details class="site-nav__sub">
+                <summary>Loja</summary>
+                <ul>
+                  <li><a href="produtos.html">Produtos</a></li>
+                  <li><a href="alimentacao.html">Alimentação</a></li>
+                  <li><a href="conforto.html">Camas e conforto</a></li>
+                  <li><a href="brinquedos.html">Brinquedos e acessórios</a></li>
+                  <li><a href="produtos.html#guia-racao">Guia de rações</a></li>
+                  <li><a href="produtos.html#duvidas-produtos">Dúvidas frequentes</a></li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="site-nav__sub">
+                <summary>Serviços</summary>
+                <ul>
+                  <li><a href="servicos.html#banho-tosa" aria-current="page">Banho &amp; Tosa</a></li>
+                  <li><a href="servicos.html#veterinarios">Serviços veterinários</a></li>
+                  <li><a href="servicos.html#agendar">Agendar horário</a></li>
+                  <li><a href="index.html#contato" aria-haspopup="dialog" aria-controls="contato-modal">Fale com a equipe</a></li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="site-nav__sub">
+                <summary>Galeria</summary>
+                <ul>
+                  <li><a href="index.html#galeria-caes">Cães</a></li>
+                  <li><a href="index.html#galeria-gatos">Gatos</a></li>
+                </ul>
+              </details>
+            </li>
+            <li><a href="index.html#newsletter">Dicas &amp; newsletter</a></li>
+            <li><a href="index.html#sobre">Sobre nós</a></li>
+            <li><a href="index.html#avaliacoes">Avaliações</a></li>
+          </ul>
+          <a class="btn btn--cta" href="#agendar">Agendar horário</a>
+        </nav>
+      </div>
+    </header>
 
-  <main id="conteudo">
+    <main id="conteudo">
+      <!-- Seção 1: Cabeçalho da página -->
+      <section class="pagina-topo" id="inicio" aria-labelledby="titulo-pagina">
+        <div class="container">
+          <nav class="migalhas" aria-label="Você está em">
+            <ol>
+              <li><a href="index.html">Início</a></li>
+              <li><a href="servicos.html" aria-current="page">Serviços</a></li>
+            </ol>
+          </nav>
+          <h1 class="pagina-topo__titulo" id="titulo-pagina">Cuidado sem pressa, do banho à consulta</h1>
+          <p class="pagina-topo__texto">Cada atendimento respeita o tempo, a pelagem e o temperamento do seu pet. Escolha o serviço e agende online.</p>
+        </div>
+      </section>
 
-    <!-- Seção 1: Cabeçalho da página -->
-    <section class="pagina-topo" aria-labelledby="titulo-pagina">
-      <div class="container">
-        <nav class="migalhas" aria-label="Você está em">
-          <ol>
-            <li><a href="index.html">Início</a></li>
-            <li><a href="servicos.html" aria-current="page">Serviços</a></li>
+      <!-- Seção 2: Banho e tosa -->
+      <section class="secao" id="banho-tosa" aria-labelledby="titulo-banho-tosa">
+        <div class="container">
+          <p class="secao__selo">Bem-estar sem pressa</p>
+          <h2 class="secao__titulo" id="titulo-banho-tosa">Banho e tosa com cuidado individual</h2>
+          <p class="secao__intro">Conversamos com o tutor antes de começar e adaptamos cada atendimento ao tipo de pelagem e às necessidades do animal.</p>
+          <div class="grade grade--2">
+            <article class="cartao">
+              <h3>Banho tranquilo</h3>
+              <p>Produtos adequados para cada pelagem, secagem cuidadosa e pausas sempre que o animal precisar.</p>
+              <ul>
+                <li>Higienização e escovação</li>
+                <li>Produtos escolhidos por tipo de pele</li>
+                <li>Ambiente acompanhado pela equipe</li>
+              </ul>
+            </article>
+            <article class="cartao">
+              <h3>Tosa personalizada</h3>
+              <p>Definimos o estilo e o comprimento junto com você, pensando na rotina e no conforto do pet.</p>
+              <ul>
+                <li>Tosa higiênica ou completa</li>
+                <li>Desembolo gentil da pelagem</li>
+                <li>Orientações para manutenção em casa</li>
+              </ul>
+            </article>
+          </div>
+          <p class="secao__acao"><a class="btn btn--primario" href="#agendar">Agendar banho ou tosa</a></p>
+        </div>
+      </section>
+
+      <!-- Seção 3: Serviços veterinários -->
+      <section class="secao secao--azul" id="veterinarios" aria-labelledby="titulo-veterinarios">
+        <div class="container">
+          <p class="secao__selo">Saúde em primeiro lugar</p>
+          <h2 class="secao__titulo" id="titulo-veterinarios">Acompanhamento veterinário próximo</h2>
+          <p class="secao__intro">Orientação clara ajuda a família a cuidar da saúde do pet em todas as etapas da vida.</p>
+          <div class="grade grade--3">
+            <article class="cartao">
+              <h3>Consultas</h3>
+              <p>Avaliação clínica e conversa sobre alimentação, comportamento e prevenção.</p>
+            </article>
+            <article class="cartao">
+              <h3>Vacinação</h3>
+              <p>Revisão do histórico vacinal e plano de cuidados explicado ao tutor.</p>
+            </article>
+            <article class="cartao">
+              <h3>Prevenção</h3>
+              <p>Acompanhamento periódico para apoiar uma vida ativa e saudável.</p>
+            </article>
+          </div>
+          <p class="secao__acao"><a class="btn btn--cta" href="#agendar">Agendar consulta</a></p>
+        </div>
+      </section>
+
+      <!-- Seção 4: Tabela de preços -->
+      <section class="secao" id="precos" aria-labelledby="titulo-precos">
+        <div class="container">
+          <h2 class="secao__titulo" id="titulo-precos">Valores de referência</h2>
+          <p class="secao__intro">O preço varia conforme o porte e a pelagem. A equipe confirma o valor final no agendamento.</p>
+          <!-- Valores fictícios, criados apenas para este trabalho acadêmico. -->
+          <div class="tabela-rolagem" role="region" aria-labelledby="legenda-precos" tabindex="0">
+            <table class="tabela">
+              <caption id="legenda-precos">
+                Banho e tosa por porte
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Porte</th>
+                  <th scope="col">Banho</th>
+                  <th scope="col">Tosa higiênica</th>
+                  <th scope="col">Banho e tosa completa</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Pequeno <span>até 10 kg</span></th>
+                  <td>R$ 60</td>
+                  <td>R$ 40</td>
+                  <td>R$ 95</td>
+                </tr>
+                <tr>
+                  <th scope="row">Médio <span>de 10 a 25 kg</span></th>
+                  <td>R$ 85</td>
+                  <td>R$ 55</td>
+                  <td>R$ 130</td>
+                </tr>
+                <tr>
+                  <th scope="row">Grande <span>de 25 a 40 kg</span></th>
+                  <td>R$ 110</td>
+                  <td>R$ 70</td>
+                  <td>R$ 170</td>
+                </tr>
+                <tr>
+                  <th scope="row">Gigante <span>acima de 40 kg</span></th>
+                  <td>R$ 140</td>
+                  <td>R$ 90</td>
+                  <td>R$ 210</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="tabela__nota">Valores ilustrativos. Pelagens longas ou com nós podem ter acréscimo.</p>
+        </div>
+      </section>
+
+      <!-- Seção 5: Como funciona -->
+      <section class="secao secao--branca" id="como-funciona" aria-labelledby="titulo-como">
+        <div class="container">
+          <h2 class="secao__titulo" id="titulo-como">Como funciona o atendimento</h2>
+          <ol class="passos">
+            <li class="passo">
+              <h3>Você agenda</h3>
+              <p>Escolha o serviço, o dia e o horário pelo formulário.</p>
+            </li>
+            <li class="passo">
+              <h3>Confirmamos</h3>
+              <p>A equipe retorna pelo telefone ou e-mail para confirmar.</p>
+            </li>
+            <li class="passo">
+              <h3>Recebemos o pet</h3>
+              <p>Conversamos sobre cuidados e preferências antes de começar.</p>
+            </li>
+            <li class="passo">
+              <h3>Você busca</h3>
+              <p>Avisamos quando estiver pronto e explicamos como foi.</p>
+            </li>
           </ol>
-        </nav>
-        <h1 class="pagina-topo__titulo" id="titulo-pagina">Cuidado sem pressa, do banho à consulta</h1>
-        <p class="pagina-topo__texto">Cada atendimento respeita o tempo, a pelagem e o temperamento do seu pet. Escolha o serviço e agende online.</p>
-      </div>
-    </section>
-
-    <!-- Seção 2: Banho e tosa -->
-    <section class="secao" id="banho-tosa" aria-labelledby="titulo-banho-tosa">
-      <div class="container">
-        <p class="secao__selo">Bem-estar sem pressa</p>
-        <h2 class="secao__titulo" id="titulo-banho-tosa">Banho e tosa com cuidado individual</h2>
-        <p class="secao__intro">Conversamos com o tutor antes de começar e adaptamos cada atendimento ao tipo de pelagem e às necessidades do animal.</p>
-        <div class="grade grade--2">
-          <article class="cartao">
-            <h3>Banho tranquilo</h3>
-            <p>Produtos adequados para cada pelagem, secagem cuidadosa e pausas sempre que o animal precisar.</p>
-            <ul>
-              <li>Higienização e escovação</li>
-              <li>Produtos escolhidos por tipo de pele</li>
-              <li>Ambiente acompanhado pela equipe</li>
-            </ul>
-          </article>
-          <article class="cartao">
-            <h3>Tosa personalizada</h3>
-            <p>Definimos o estilo e o comprimento junto com você, pensando na rotina e no conforto do pet.</p>
-            <ul>
-              <li>Tosa higiênica ou completa</li>
-              <li>Desembolo gentil da pelagem</li>
-              <li>Orientações para manutenção em casa</li>
-            </ul>
-          </article>
         </div>
-        <p class="secao__acao"><a class="btn btn--primario" href="#agendar">Agendar banho ou tosa</a></p>
-      </div>
-    </section>
+      </section>
 
-    <!-- Seção 3: Serviços veterinários -->
-    <section class="secao secao--azul" id="veterinarios" aria-labelledby="titulo-veterinarios">
-      <div class="container">
-        <p class="secao__selo">Saúde em primeiro lugar</p>
-        <h2 class="secao__titulo" id="titulo-veterinarios">Acompanhamento veterinário próximo</h2>
-        <p class="secao__intro">Orientação clara ajuda a família a cuidar da saúde do pet em todas as etapas da vida.</p>
-        <div class="grade grade--3">
-          <article class="cartao">
-            <h3>Consultas</h3>
-            <p>Avaliação clínica e conversa sobre alimentação, comportamento e prevenção.</p>
-          </article>
-          <article class="cartao">
-            <h3>Vacinação</h3>
-            <p>Revisão do histórico vacinal e plano de cuidados explicado ao tutor.</p>
-          </article>
-          <article class="cartao">
-            <h3>Prevenção</h3>
-            <p>Acompanhamento periódico para apoiar uma vida ativa e saudável.</p>
-          </article>
+      <!-- Seção 6: Agendamento (formulário) -->
+      <section class="secao" id="agendar" aria-labelledby="titulo-agendar">
+        <div class="container">
+          <p class="secao__selo">Agendamento online</p>
+          <h2 class="secao__titulo" id="titulo-agendar">Agende um horário</h2>
+          <p class="secao__intro">Preencha os dados abaixo. Os campos com asterisco são obrigatórios.</p>
+
+          <div class="agendamento">
+            <form class="agendar__form" id="form-agendamento" action="#" method="post" novalidate>
+              <div class="linha">
+                <div class="campo">
+                  <label for="ag-nome">Seu nome *</label>
+                  <input type="text" id="ag-nome" name="nome" autocomplete="name" required aria-describedby="ag-nome-erro">
+                  <span class="campo__erro" id="ag-nome-erro"></span>
+                </div>
+                <div class="campo">
+                  <label for="ag-email">E-mail *</label>
+                  <input type="email" id="ag-email" name="email" autocomplete="email" required aria-describedby="ag-email-erro">
+                  <span class="campo__erro" id="ag-email-erro"></span>
+                </div>
+              </div>
+
+              <div class="linha">
+                <div class="campo">
+                  <label for="ag-telefone">Telefone com DDD *</label>
+                  <input
+                    type="tel"
+                    id="ag-telefone"
+                    name="telefone"
+                    autocomplete="tel"
+                    inputmode="tel"
+                    placeholder="(51) 99999-9999"
+                    required
+                    aria-describedby="ag-telefone-erro">
+                  <span class="campo__erro" id="ag-telefone-erro"></span>
+                </div>
+                <div class="campo">
+                  <label for="ag-pet">Nome do pet *</label>
+                  <input type="text" id="ag-pet" name="pet" required aria-describedby="ag-pet-erro">
+                  <span class="campo__erro" id="ag-pet-erro"></span>
+                </div>
+              </div>
+
+              <div class="linha">
+                <div class="campo">
+                  <label for="ag-especie">Espécie *</label>
+                  <select id="ag-especie" name="especie" required aria-describedby="ag-especie-erro">
+                    <option value="">Selecione</option>
+                    <option value="cao">Cão</option>
+                    <option value="gato">Gato</option>
+                    <option value="outro">Outro</option>
+                  </select>
+                  <span class="campo__erro" id="ag-especie-erro"></span>
+                </div>
+                <div class="campo">
+                  <label for="ag-servico">Serviço *</label>
+                  <select id="ag-servico" name="servico" required aria-describedby="ag-servico-erro">
+                    <option value="">Selecione</option>
+                    <optgroup label="Banho e tosa">
+                      <option value="banho">Banho</option>
+                      <option value="tosa-higienica">Tosa higiênica</option>
+                      <option value="banho-tosa">Banho e tosa completa</option>
+                    </optgroup>
+                    <optgroup label="Veterinário">
+                      <option value="consulta">Consulta</option>
+                      <option value="vacina">Vacinação</option>
+                    </optgroup>
+                  </select>
+                  <span class="campo__erro" id="ag-servico-erro"></span>
+                </div>
+              </div>
+
+              <fieldset class="campo" aria-describedby="ag-porte-erro">
+                <legend>Porte do pet *</legend>
+                <div class="opcoes">
+                  <label><input type="radio" name="porte" value="pequeno" required> Pequeno</label>
+                  <label><input type="radio" name="porte" value="medio"> Médio</label>
+                  <label><input type="radio" name="porte" value="grande"> Grande</label>
+                  <label><input type="radio" name="porte" value="gigante"> Gigante</label>
+                </div>
+                <span class="campo__erro" id="ag-porte-erro"></span>
+              </fieldset>
+
+              <div class="linha">
+                <div class="campo">
+                  <label for="ag-data">Data desejada *</label>
+                  <input type="date" id="ag-data" name="data" required aria-describedby="ag-data-erro">
+                  <span class="campo__erro" id="ag-data-erro"></span>
+                </div>
+                <div class="campo">
+                  <label for="ag-horario">Horário *</label>
+                  <select id="ag-horario" name="horario" required aria-describedby="ag-horario-erro">
+                    <option value="">Selecione</option>
+                    <option value="09:00">09h00</option>
+                    <option value="10:30">10h30</option>
+                    <option value="13:30">13h30</option>
+                    <option value="15:00">15h00</option>
+                    <option value="16:30">16h30</option>
+                  </select>
+                  <span class="campo__erro" id="ag-horario-erro"></span>
+                </div>
+              </div>
+
+              <div class="campo">
+                <label for="ag-obs">Observações</label>
+                <textarea id="ag-obs" name="observacoes" rows="4" maxlength="300" placeholder="Alergias, medos, cuidados especiais..."></textarea>
+              </div>
+
+              <div class="campo campo--check">
+                <input type="checkbox" id="ag-aceite" name="aceite" required aria-describedby="ag-aceite-erro">
+                <label for="ag-aceite">Autorizo o contato da PetNac para confirmar o agendamento. *</label>
+                <span class="campo__erro" id="ag-aceite-erro"></span>
+              </div>
+
+              <button class="btn btn--primario" type="submit">Solicitar agendamento</button>
+              <p class="form__retorno" id="ag-retorno" role="status" aria-live="polite"></p>
+            </form>
+
+            <aside class="agendar__aviso" aria-labelledby="titulo-aviso">
+              <h3 id="titulo-aviso">Antes da visita</h3>
+              <ul>
+                <li>Leve a carteira de vacinação em consultas.</li>
+                <li>Avise se o pet tem alergias ou medo de barulho.</li>
+                <li>Chegue 10 minutos antes do horário.</li>
+                <li>Cancelamentos podem ser feitos até 2 horas antes.</li>
+              </ul>
+            </aside>
+          </div>
         </div>
-        <p class="secao__acao"><a class="btn btn--cta" href="#agendar">Agendar consulta</a></p>
-      </div>
-    </section>
+      </section>
 
-    <!-- Seção 4: Tabela de preços -->
-    <section class="secao" id="precos" aria-labelledby="titulo-precos">
-      <div class="container">
-        <h2 class="secao__titulo" id="titulo-precos">Valores de referência</h2>
-        <p class="secao__intro">O preço varia conforme o porte e a pelagem. A equipe confirma o valor final no agendamento.</p>
-        <!-- Valores fictícios, criados apenas para este trabalho acadêmico. -->
-        <div class="tabela-rolagem" role="region" aria-labelledby="legenda-precos" tabindex="0">
-          <table class="tabela">
-            <caption id="legenda-precos">Banho e tosa por porte</caption>
-            <thead>
-              <tr>
-                <th scope="col">Porte</th>
-                <th scope="col">Banho</th>
-                <th scope="col">Tosa higiênica</th>
-                <th scope="col">Banho e tosa completa</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">Pequeno <span>até 10 kg</span></th><td>R$ 60</td><td>R$ 40</td><td>R$ 95</td></tr>
-              <tr><th scope="row">Médio <span>de 10 a 25 kg</span></th><td>R$ 85</td><td>R$ 55</td><td>R$ 130</td></tr>
-              <tr><th scope="row">Grande <span>de 25 a 40 kg</span></th><td>R$ 110</td><td>R$ 70</td><td>R$ 170</td></tr>
-              <tr><th scope="row">Gigante <span>acima de 40 kg</span></th><td>R$ 140</td><td>R$ 90</td><td>R$ 210</td></tr>
-            </tbody>
-          </table>
+      <!-- Seção 7: Dúvidas frequentes (acordeão) -->
+      <section class="secao secao--azul" id="duvidas" aria-labelledby="titulo-duvidas">
+        <div class="container">
+          <h2 class="secao__titulo" id="titulo-duvidas">Dúvidas sobre os serviços</h2>
+          <div class="acordeao">
+            <details>
+              <summary>Quanto tempo dura um banho e tosa?</summary>
+              <p>Em média, de 1 a 3 horas, conforme o porte, a pelagem e o temperamento do pet. A equipe avisa quando ele estiver pronto.</p>
+            </details>
+            <details>
+              <summary>Meu pet tem medo. Posso ficar por perto?</summary>
+              <p>Conversamos antes do atendimento e fazemos pausas sempre que necessário. Conte o que sabe sobre ele no campo de observações.</p>
+            </details>
+            <details>
+              <summary>Quais vacinas posso aplicar na PetNac?</summary>
+              <p>A veterinária revisa o histórico do pet e indica o plano de vacinação adequado. Leve a carteira de vacinação na consulta.</p>
+            </details>
+            <details>
+              <summary>Como remarco ou cancelo?</summary>
+              <p>Fale com a equipe pelo telefone ou e-mail informado no agendamento, com pelo menos 2 horas de antecedência.</p>
+            </details>
+          </div>
         </div>
-        <p class="tabela__nota">Valores ilustrativos. Pelagens longas ou com nós podem ter acréscimo.</p>
-      </div>
-    </section>
+      </section>
 
-    <!-- Seção 5: Como funciona -->
-    <section class="secao secao--branca" id="como-funciona" aria-labelledby="titulo-como">
-      <div class="container">
-        <h2 class="secao__titulo" id="titulo-como">Como funciona o atendimento</h2>
-        <ol class="passos">
-          <li class="passo">
-            <h3>Você agenda</h3>
-            <p>Escolha o serviço, o dia e o horário pelo formulário.</p>
-          </li>
-          <li class="passo">
-            <h3>Confirmamos</h3>
-            <p>A equipe retorna pelo telefone ou e-mail para confirmar.</p>
-          </li>
-          <li class="passo">
-            <h3>Recebemos o pet</h3>
-            <p>Conversamos sobre cuidados e preferências antes de começar.</p>
-          </li>
-          <li class="passo">
-            <h3>Você busca</h3>
-            <p>Avisamos quando estiver pronto e explicamos como foi.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Seção 6: Agendamento (formulário) -->
-    <section class="secao" id="agendar" aria-labelledby="titulo-agendar">
-      <div class="container">
-        <p class="secao__selo">Agendamento online</p>
-        <h2 class="secao__titulo" id="titulo-agendar">Agende um horário</h2>
-        <p class="secao__intro">Preencha os dados abaixo. Os campos com asterisco são obrigatórios.</p>
-
-        <div class="agendamento">
-          <form class="agendar__form" id="form-agendamento" action="#" method="post" novalidate>
-            <div class="linha">
-              <div class="campo">
-                <label for="ag-nome">Seu nome *</label>
-                <input type="text" id="ag-nome" name="nome" autocomplete="name" required aria-describedby="ag-nome-erro">
-                <span class="campo__erro" id="ag-nome-erro"></span>
-              </div>
-              <div class="campo">
-                <label for="ag-email">E-mail *</label>
-                <input type="email" id="ag-email" name="email" autocomplete="email" required aria-describedby="ag-email-erro">
-                <span class="campo__erro" id="ag-email-erro"></span>
-              </div>
-            </div>
-
-            <div class="linha">
-              <div class="campo">
-                <label for="ag-telefone">Telefone com DDD *</label>
-                <input type="tel" id="ag-telefone" name="telefone" autocomplete="tel" inputmode="tel" placeholder="(51) 99999-9999" required aria-describedby="ag-telefone-erro">
-                <span class="campo__erro" id="ag-telefone-erro"></span>
-              </div>
-              <div class="campo">
-                <label for="ag-pet">Nome do pet *</label>
-                <input type="text" id="ag-pet" name="pet" required aria-describedby="ag-pet-erro">
-                <span class="campo__erro" id="ag-pet-erro"></span>
-              </div>
-            </div>
-
-            <div class="linha">
-              <div class="campo">
-                <label for="ag-especie">Espécie *</label>
-                <select id="ag-especie" name="especie" required aria-describedby="ag-especie-erro">
-                  <option value="">Selecione</option>
-                  <option value="cao">Cão</option>
-                  <option value="gato">Gato</option>
-                  <option value="outro">Outro</option>
-                </select>
-                <span class="campo__erro" id="ag-especie-erro"></span>
-              </div>
-              <div class="campo">
-                <label for="ag-servico">Serviço *</label>
-                <select id="ag-servico" name="servico" required aria-describedby="ag-servico-erro">
-                  <option value="">Selecione</option>
-                  <optgroup label="Banho e tosa">
-                    <option value="banho">Banho</option>
-                    <option value="tosa-higienica">Tosa higiênica</option>
-                    <option value="banho-tosa">Banho e tosa completa</option>
-                  </optgroup>
-                  <optgroup label="Veterinário">
-                    <option value="consulta">Consulta</option>
-                    <option value="vacina">Vacinação</option>
-                  </optgroup>
-                </select>
-                <span class="campo__erro" id="ag-servico-erro"></span>
-              </div>
-            </div>
-
-            <fieldset class="campo" aria-describedby="ag-porte-erro">
-              <legend>Porte do pet *</legend>
-              <div class="opcoes">
-                <label><input type="radio" name="porte" value="pequeno" required> Pequeno</label>
-                <label><input type="radio" name="porte" value="medio"> Médio</label>
-                <label><input type="radio" name="porte" value="grande"> Grande</label>
-                <label><input type="radio" name="porte" value="gigante"> Gigante</label>
-              </div>
-              <span class="campo__erro" id="ag-porte-erro"></span>
-            </fieldset>
-
-            <div class="linha">
-              <div class="campo">
-                <label for="ag-data">Data desejada *</label>
-                <input type="date" id="ag-data" name="data" required aria-describedby="ag-data-erro">
-                <span class="campo__erro" id="ag-data-erro"></span>
-              </div>
-              <div class="campo">
-                <label for="ag-horario">Horário *</label>
-                <select id="ag-horario" name="horario" required aria-describedby="ag-horario-erro">
-                  <option value="">Selecione</option>
-                  <option value="09:00">09h00</option>
-                  <option value="10:30">10h30</option>
-                  <option value="13:30">13h30</option>
-                  <option value="15:00">15h00</option>
-                  <option value="16:30">16h30</option>
-                </select>
-                <span class="campo__erro" id="ag-horario-erro"></span>
-              </div>
-            </div>
-
-            <div class="campo">
-              <label for="ag-obs">Observações</label>
-              <textarea id="ag-obs" name="observacoes" rows="4" maxlength="300" placeholder="Alergias, medos, cuidados especiais..."></textarea>
-            </div>
-
-            <div class="campo campo--check">
-              <input type="checkbox" id="ag-aceite" name="aceite" required aria-describedby="ag-aceite-erro">
-              <label for="ag-aceite">Autorizo o contato da PetNac para confirmar o agendamento. *</label>
-              <span class="campo__erro" id="ag-aceite-erro"></span>
-            </div>
-
-            <button class="btn btn--primario" type="submit">Solicitar agendamento</button>
-            <p class="form__retorno" id="ag-retorno" role="status" aria-live="polite"></p>
-          </form>
-
-          <aside class="agendar__aviso" aria-labelledby="titulo-aviso">
-            <h3 id="titulo-aviso">Antes da visita</h3>
-            <ul>
-              <li>Leve a carteira de vacinação em consultas.</li>
-              <li>Avise se o pet tem alergias ou medo de barulho.</li>
-              <li>Chegue 10 minutos antes do horário.</li>
-              <li>Cancelamentos podem ser feitos até 2 horas antes.</li>
-            </ul>
-          </aside>
+      <!-- Seção 8: Chamada final -->
+      <section class="chamada" aria-labelledby="titulo-chamada">
+        <div class="container chamada__conteudo">
+          <div>
+            <h2 id="titulo-chamada">Já escolheu o que o seu pet precisa?</h2>
+            <p>Veja também os produtos selecionados pela equipe.</p>
+          </div>
+          <a class="btn btn--primario" href="produtos.html">Ver produtos</a>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
-    <!-- Seção 7: Dúvidas frequentes (acordeão) -->
-    <section class="secao secao--azul" id="duvidas" aria-labelledby="titulo-duvidas">
-      <div class="container">
-        <h2 class="secao__titulo" id="titulo-duvidas">Dúvidas sobre os serviços</h2>
-        <div class="acordeao">
-          <details>
-            <summary>Quanto tempo dura um banho e tosa?</summary>
-            <p>Em média, de 1 a 3 horas, conforme o porte, a pelagem e o temperamento do pet. A equipe avisa quando ele estiver pronto.</p>
-          </details>
-          <details>
-            <summary>Meu pet tem medo. Posso ficar por perto?</summary>
-            <p>Conversamos antes do atendimento e fazemos pausas sempre que necessário. Conte o que sabe sobre ele no campo de observações.</p>
-          </details>
-          <details>
-            <summary>Quais vacinas posso aplicar na PetNac?</summary>
-            <p>A veterinária revisa o histórico do pet e indica o plano de vacinação adequado. Leve a carteira de vacinação na consulta.</p>
-          </details>
-          <details>
-            <summary>Como remarco ou cancelo?</summary>
-            <p>Fale com a equipe pelo telefone ou e-mail informado no agendamento, com pelo menos 2 horas de antecedência.</p>
-          </details>
+    <!-- Rodapé -->
+    <footer class="site-footer">
+      <div class="container site-footer__grade">
+        <section class="site-footer__bloco site-footer__newsletter" id="newsletter" aria-labelledby="titulo-newsletter">
+          <p class="site-footer__newsletter-selo">Newsletter</p>
+          <h2 class="site-footer__titulo" id="titulo-newsletter">Receba ofertas exclusivas no seu e-mail</h2>
+          <button class="btn btn--cta newsletter__abrir" type="button" data-newsletter-abrir aria-haspopup="dialog" aria-controls="newsletter-modal">
+            Assinar newsletter
+          </button>
+        </section>
+
+        <div class="site-footer__bloco">
+          <h2 class="site-footer__titulo">Visite a loja</h2>
+          <address>Rua das Patinhas, 120, Centro</address>
+          <p>Segunda a sábado, das 9h às 19h</p>
+          <p><a href="tel:+551140042020">(11) 4004-2020</a><br><a href="mailto:contato@petnac.com.br">contato@petnac.com.br</a></p>
+          <div
+            class="mapa"
+            data-mapa="https://www.openstreetmap.org/export/embed.html?bbox=-51.2300%2C-30.0450%2C-51.2100%2C-30.0250&amp;layer=mapnik&amp;marker=-30.0350%2C-51.2200"
+          >
+            <button class="btn btn--contorno" type="button">Ver mapa da loja</button>
+          </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Seção 8: Chamada final -->
-    <section class="chamada" aria-labelledby="titulo-chamada">
-      <div class="container chamada__conteudo">
-        <div>
-          <h2 id="titulo-chamada">Já escolheu o que o seu pet precisa?</h2>
-          <p>Veja também os produtos selecionados pela equipe.</p>
-        </div>
-        <a class="btn btn--primario" href="produtos.html">Ver produtos</a>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Rodapé: se o rodapé do index.html tiver mais blocos (mapa, redes, newsletter), copie-o para cá. -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="site-footer__grade">
         <div class="site-footer__marca">
-          <a class="logo logo--rodape" href="index.html" aria-label="PetNac, página inicial"><span class="logo__marca" aria-hidden="true">P</span>Pet<span class="logo__nac">Nac</span></a>
-          <p>Carinho em cada detalhe.</p>
+          <p class="logo logo--rodape"><span class="logo__marca" aria-hidden="true">P</span>Pet<span class="logo__nac">Nac</span></p>
+          <p>Cuidado de verdade para quem transforma qualquer casa em lar.</p>
+          <h2 class="site-footer__titulo">Siga a PetNac</h2>
+          <ul class="redes">
+            <li>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                  <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                  <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
+                  <circle cx="18" cy="6" r="1" fill="currentColor"></circle>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"></circle>
+                  <path
+                    d="M13.5 20v-7h2.3l.4-2.8h-2.7V8.4c0-.8.3-1.3 1.4-1.3h1.4V4.6c-.7-.1-1.4-.2-2.1-.2-2.2 0-3.7 1.3-3.7 3.8v2h-2.4V13h2.4v7z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                  <path
+                    d="M20 11.6a8 8 0 0 1-11.8 7l-4.2 1.1 1.1-4.1A8 8 0 1 1 20 11.6Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.8"
+                  ></path>
+                  <path
+                    d="M9 8.5c.3-.4.5-.4.7-.4h.4c.2 0 .3.1.4.4l.6 1.5c.1.2 0 .4-.1.5l-.5.6c-.1.1-.1.3 0 .4.3.5.8 1 1.3 1.3.5.3.8.4 1 .3l.6-.7c.1-.2.3-.2.5-.1l1.5.7c.2.1.3.2.3.4 0 .3-.2 1-.7 1.3-.5.4-1 .5-1.6.4-.5-.1-1.3-.4-2.3-1.1-1.1-.8-1.8-1.7-2.1-2.2-.3-.5-.6-1.2-.5-1.8 0-.6.3-1 .5-1.3Z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                  <rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                  <path d="m10 9 5 3-5 3z" fill="currentColor"></path>
+                </svg>
+              </a>
+            </li>
+          </ul>
         </div>
-        <nav class="site-footer__bloco" aria-label="Rodapé">
-          <h2 class="site-footer__titulo">Navegue</h2>
-          <p><a href="produtos.html">Produtos</a></p>
-          <p><a href="servicos.html">Serviços</a></p>
-          <p><a href="index.html#sobre">Sobre nós</a></p>
-        </nav>
       </div>
-      <div class="site-footer__base">
-        <p>&copy; 2026 PetNac. Projeto acadêmico, UNISENAC.</p>
-        <p>Imagens e textos de exemplo, com créditos no código-fonte.</p>
+
+      <div class="container site-footer__base">
+        <p>&copy; 2026 PetNac. Projeto acadêmico, UNISENAC. Pet feliz, humano feliz.</p>
+        <a class="topo" href="#inicio">Voltar ao topo</a>
       </div>
-    </div>
-  </footer>
-</body>
+    </footer>
+    <dialog class="site-modal contato-modal" id="contato-modal" aria-labelledby="contato-modal-titulo" aria-describedby="contato-modal-texto">
+      <div class="site-modal__cabecalho">
+        <p class="site-modal__selo">Atendimento PetNac</p>
+        <button class="site-modal__fechar" type="button" data-contato-fechar aria-label="Fechar janela">&times;</button>
+      </div>
+      <h2 class="site-modal__titulo" id="contato-modal-titulo">Fale com a gente</h2>
+      <p class="site-modal__texto" id="contato-modal-texto">Preencha os dados e nossa equipe responderá em até 1 dia útil.</p>
+      <form class="form contato__formulario" action="#" method="post" novalidate data-validar data-sucesso="Mensagem enviada. Respondemos em até 1 dia útil.">
+        <div class="campo">
+          <label for="contato-nome">Nome</label>
+          <input id="contato-nome" name="nome" type="text" autocomplete="name" required minlength="3">
+          <span class="campo__erro" data-erro></span>
+        </div>
+        <div class="campo">
+          <label for="contato-email">E-mail</label>
+          <input id="contato-email" name="email" type="email" autocomplete="email" required>
+          <span class="campo__erro" data-erro></span>
+        </div>
+        <div class="campo">
+          <label for="contato-telefone">Telefone</label>
+          <input id="contato-telefone" name="telefone" type="tel" autocomplete="tel" required>
+          <span class="campo__erro" data-erro></span>
+        </div>
+        <div class="campo">
+          <label for="contato-pet">Nome do pet</label>
+          <input id="contato-pet" name="pet" type="text" required minlength="2">
+          <span class="campo__erro" data-erro></span>
+        </div>
+        <div class="campo">
+          <label for="contato-tipo-pet">Tipo de pet (opcional)</label>
+          <select id="contato-tipo-pet" name="tipo-pet">
+            <option value="">Selecione</option>
+            <option value="cao">Cão</option>
+            <option value="gato">Gato</option>
+            <option value="outro">Outro</option>
+          </select>
+          <span class="campo__erro" data-erro></span>
+        </div>
+        <div class="campo">
+          <label for="contato-retorno">Como prefere receber retorno? (opcional)</label>
+          <select id="contato-retorno" name="canal-retorno">
+            <option value="">Sem preferência</option>
+            <option value="telefone">Telefone</option>
+            <option value="email">E-mail</option>
+            <option value="whatsapp">WhatsApp</option>
+          </select>
+          <span class="campo__erro" data-erro></span>
+        </div>
+        <div class="campo">
+          <label for="contato-horario">Melhor horário para retorno? (opcional)</label>
+          <select id="contato-horario" name="horario-retorno">
+            <option value="">Sem preferência</option>
+            <option value="manha">Manhã</option>
+            <option value="tarde">Tarde</option>
+            <option value="noite">Noite</option>
+          </select>
+          <span class="campo__erro" data-erro></span>
+        </div>
+        <div class="campo">
+          <label for="contato-data">Data desejada para atendimento (opcional)</label>
+          <input id="contato-data" name="data-atendimento" type="date" data-minimo-hoje>
+          <span class="campo__erro" data-erro></span>
+        </div>
+        <div class="campo">
+          <label for="contato-hora">Horário desejado (opcional)</label>
+          <input id="contato-hora" name="hora-atendimento" type="time" step="1800">
+          <span class="campo__erro" data-erro></span>
+        </div>
+        <div class="campo">
+          <label for="contato-assunto">Assunto</label>
+          <select id="contato-assunto" name="assunto" required>
+            <option value="">Como podemos ajudar?</option>
+            <option>Dúvidas sobre produtos</option>
+            <option>Banho e tosa</option>
+            <option>Consultas e vacinas</option>
+            <option>Outro assunto</option>
+          </select>
+          <span class="campo__erro" data-erro></span>
+        </div>
+        <div class="campo campo--largo">
+          <label for="contato-mensagem">Mensagem</label>
+          <textarea id="contato-mensagem" name="mensagem" rows="4" required minlength="10"></textarea>
+          <span class="campo__erro" data-erro></span>
+        </div>
+        <button class="btn btn--cta" type="submit">Enviar mensagem</button>
+        <p class="form__retorno" role="status" data-retorno></p>
+      </form>
+    </dialog>
+
+    <dialog class="site-modal newsletter-modal" id="newsletter-modal" aria-labelledby="newsletter-modal-titulo" aria-describedby="newsletter-modal-texto">
+      <div class="site-modal__cabecalho">
+        <p class="site-modal__selo">Newsletter</p>
+        <button class="site-modal__fechar" type="button" data-newsletter-fechar aria-label="Fechar janela">&times;</button>
+      </div>
+      <h2 class="site-modal__titulo" id="newsletter-modal-titulo">Receba ofertas exclusivas</h2>
+      <p class="site-modal__texto" id="newsletter-modal-texto">Informe seu e-mail para receber novidades e ofertas da PetNac.</p>
+      <form class="form newsletter__formulario" action="#" method="post" novalidate data-validar data-sucesso="Inscrição feita. Confira seu e-mail.">
+        <div class="newsletter__linha">
+          <div class="campo newsletter__campo-email">
+            <label class="newsletter__label-visivel" for="news-email">E-mail</label>
+            <input id="news-email" name="email" type="email" autocomplete="email" placeholder="E-mail" required>
+            <span class="campo__erro" data-erro></span>
+          </div>
+          <button class="newsletter__enviar" type="submit" aria-label="Quero receber a newsletter"><span aria-hidden="true">&#8594;</span></button>
+        </div>
+        <p class="form__retorno" role="status" data-retorno></p>
+      </form>
+    </dialog>
+  </body>
 </html>
