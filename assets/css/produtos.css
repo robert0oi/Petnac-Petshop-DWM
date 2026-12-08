@@ -1,0 +1,48 @@
+/* PetNac | produtos.css
+   Estilos exclusivos da página de produtos: vitrine, ferramentas e abas.
+   Breakpoints (definidos pelo conteúdo):
+   - 36em: a vitrine cabe em 2 colunas e as ferramentas ficam lado a lado.
+   - 56em: a vitrine cabe em 3 colunas. */
+
+/* Ferramentas da vitrine */
+.ferramentas { display: grid; gap: 12px; margin-bottom: 16px; }
+.ferramentas .campo { margin-bottom: 0; }
+.vitrine__status { margin: 0 0 16px; color: var(--cinza); font-size: 14px; }
+.vitrine__vazio { padding: 24px; border: 1px dashed var(--borda); border-radius: 12px; background: white; color: var(--cinza); }
+.vitrine__vazio[hidden] { display: none; }
+
+/* Cartão de produto */
+.produto { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--borda); border-radius: 12px; background: white; }
+.produto[hidden] { display: none; }
+.produto__visual { display: flex; align-items: flex-end; min-height: 120px; padding: 12px; background: var(--azul); color: white; }
+.produto__visual--alimentacao { background: linear-gradient(135deg, #9A5200, var(--laranja)); color: var(--texto); }
+.produto__visual--brinquedos { background: linear-gradient(135deg, #1F6F4A, #3DA877); }
+.produto__visual--conforto { background: linear-gradient(135deg, var(--azul-escuro), var(--azul)); }
+.produto__visual--passeio { background: linear-gradient(135deg, #5B3F8C, #8A6BC4); }
+.produto__categoria { margin: 0; padding: 2px 10px; border-radius: 20px; background: rgba(255, 255, 255, .9); color: var(--texto); font-size: 13px; font-weight: 600; }
+.produto__corpo { display: flex; flex: 1; flex-direction: column; padding: 16px; }
+.produto__corpo h3 { margin: 0 0 6px; color: var(--azul-escuro); font-size: 18px; }
+.produto__descricao { margin: 0 0 12px; color: var(--cinza); font-size: 15px; }
+.produto__preco { margin: auto 0 12px; color: var(--azul); font: 700 22px "Poppins", Arial, sans-serif; }
+.produto__preco small { display: block; color: var(--cinza); font: 400 13px "Inter", Arial, sans-serif; }
+
+/* Abas do guia de rações */
+.abas__lista { display: none; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.js .abas__lista { display: flex; }
+.aba { padding: 10px 20px; border: 2px solid var(--azul); border-radius: 30px; background: white; color: var(--azul); font: 600 1rem "Inter", Arial, sans-serif; cursor: pointer; }
+.aba[aria-selected="true"] { background: var(--azul); color: white; }
+.aba:hover { opacity: .85; }
+.abas__painel { margin-bottom: 16px; padding: 20px; border: 1px solid var(--borda); border-radius: 12px; background: white; }
+.abas__painel[hidden] { display: none; }
+.abas__painel h3 { margin-top: 0; color: var(--azul-escuro); }
+.abas__painel li { position: relative; margin-top: 8px; padding-left: 20px; }
+.abas__painel li::before { position: absolute; left: 0; color: var(--azul); content: "✓"; }
+
+@media (min-width: 36em) {
+  .ferramentas { grid-template-columns: 2fr 1fr; align-items: end; }
+  .vitrine { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 56em) {
+  .vitrine { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

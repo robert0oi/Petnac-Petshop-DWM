@@ -1,0 +1,47 @@
+/* PetNac | servicos.css
+   Estilos exclusivos da página de serviços: tabela de preços, passos e agendamento.
+   Breakpoints (definidos pelo conteúdo):
+   - 36em: passos e campos do formulário cabem em 2 colunas.
+   - 56em: os passos cabem em 4 colunas e o formulário ganha uma coluna de apoio. */
+
+/* Tabela de preços */
+.tabela-rolagem { overflow-x: auto; border: 1px solid var(--borda); border-radius: 12px; background: white; }
+.tabela-rolagem:focus { outline: 3px solid var(--laranja); }
+.tabela { width: 100%; min-width: 520px; border-collapse: collapse; }
+.tabela caption { padding: 14px 16px; color: var(--azul-escuro); font: 600 18px "Poppins", Arial, sans-serif; text-align: left; }
+.tabela th, .tabela td { padding: 12px 16px; border-top: 1px solid var(--borda); text-align: left; }
+.tabela thead th { background: #EAF3FA; color: var(--azul-escuro); }
+.tabela tbody th { font-weight: 600; }
+.tabela tbody th span { display: block; color: var(--cinza); font-size: 14px; font-weight: 400; }
+.tabela tbody tr:nth-child(even) { background: #F8FAFC; }
+.tabela__nota { margin: 12px 0 0; color: var(--cinza); font-size: 14px; }
+
+/* Como funciona */
+.passos { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; counter-reset: passo; }
+.passo { position: relative; padding: 20px 20px 20px 72px; border: 1px solid var(--borda); border-radius: 12px; background: white; counter-increment: passo; }
+.passo::before { position: absolute; top: 20px; left: 20px; width: 36px; height: 36px; border-radius: 50%; background: var(--laranja); color: var(--texto); content: counter(passo); font: 700 18px/36px "Poppins", Arial, sans-serif; text-align: center; }
+.passo h3 { margin: 0 0 6px; color: var(--azul-escuro); font-size: 18px; }
+.passo p { margin: 0; color: var(--cinza); }
+
+/* Agendamento */
+.agendamento { display: grid; gap: 24px; }
+.agendar__form { padding: 20px; border: 1px solid var(--borda); border-radius: 12px; background: white; }
+.agendar__form fieldset { margin: 0 0 14px; padding: 0; border: 0; }
+.agendar__form legend { margin-bottom: 4px; padding: 0; font-weight: 600; }
+.opcoes { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.opcoes label { display: inline-flex; align-items: center; gap: 6px; }
+.agendar__aviso { padding: 20px; border-left: 4px solid var(--laranja); border-radius: 0 12px 12px 0; background: var(--creme); }
+.agendar__aviso h3 { margin-top: 0; color: var(--azul-escuro); }
+.agendar__aviso li { position: relative; margin-top: 8px; padding-left: 20px; }
+.agendar__aviso li::before { position: absolute; left: 0; color: var(--azul); content: "✓"; }
+.agendar__form .form__retorno:empty { display: none; }
+
+@media (min-width: 36em) {
+  .passos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .agendar__form .linha { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; }
+}
+
+@media (min-width: 56em) {
+  .passos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .agendamento { grid-template-columns: 2fr 1fr; align-items: start; }
+}

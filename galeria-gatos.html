@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galeria de gatos | PetNac</title>
+  <meta name="description" content="Galeria de fotos de gatos da PetNac.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Poppins:wght@600;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/paginas-internas.css">
+  <link rel="stylesheet" href="assets/css/galeria.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/galeria.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a class="logo" href="index.html" aria-label="PetNac, página inicial">
+        <span class="logo__marca" aria-hidden="true">P</span>Pet<span class="logo__nac">Nac</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="site-nav" id="menu" aria-label="Principal">
+        <ul class="site-nav__list">
+          <li>
+            <details class="site-nav__sub">
+              <summary>Loja</summary>
+              <ul>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="produtos.html#guia-racao">Guia de rações</a></li>
+                <li><a href="produtos.html#duvidas-produtos">Dúvidas frequentes</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details class="site-nav__sub">
+              <summary>Serviços</summary>
+              <ul>
+                <li><a href="servicos.html#banho-tosa">Banho &amp; Tosa</a></li>
+                <li><a href="servicos.html#veterinarios">Serviços veterinários</a></li>
+                <li><a href="servicos.html#agendar">Agendar horário</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details class="site-nav__sub">
+              <summary>Galeria</summary>
+              <ul>
+                <li><a href="galeria-caes.html">Cães</a></li>
+                <li><a href="galeria-gatos.html" aria-current="page">Gatos</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="blog.html">Dicas &amp; newsletter</a></li>
+          <li><a href="index.html#sobre">Sobre nós</a></li>
+          <li><a href="index.html#avaliacoes">Avaliações</a></li>
+        </ul>
+        <a class="btn btn--cta" href="servicos.html#agendar">Agendar horário</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- Seção 1: Cabeçalho da página -->
+    <section class="pagina-topo" aria-labelledby="titulo-pagina">
+      <div class="container">
+        <nav class="migalhas" aria-label="Você está em">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li>Galeria</li>
+            <li><a href="galeria-gatos.html" aria-current="page">Gatos</a></li>
+          </ol>
+        </nav>
+        <h1 class="pagina-topo__titulo" id="titulo-pagina">Gatos curiosos, pausas tranquilas</h1>
+        <p class="pagina-topo__texto">Personalidades únicas, muita curiosidade e os melhores lugares para uma soneca.</p>
+      </div>
+    </section>
+
+    <!-- Seção 2: Galeria de fotos com visualizador ampliado -->
+    <section class="secao" id="galeria" aria-labelledby="titulo-galeria">
+      <div class="container">
+        <p class="secao__selo">Pequenos exploradores</p>
+        <h2 class="secao__titulo" id="titulo-galeria">Galeria de gatos</h2>
+        <p class="secao__intro">Clique em uma foto para ampliar. Use as setas do teclado para passar de uma para outra.</p>
+        <!-- Fotografias: Unsplash, imagens servidas com dimensões otimizadas. -->
+        <div class="fotos">
+          <figure class="foto">
+            <a class="foto__link" href="assets/img/galeria-gatos-01.jpg" aria-label="Ampliar foto: Olhar atento de quem observa tudo">
+              <img src="assets/img/galeria-gatos-01.jpg" width="720" height="480" alt="Gato olhando atentamente para a câmera" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Olhar atento de quem observa tudo</figcaption>
+          </figure>
+          <figure class="foto">
+            <a class="foto__link" href="assets/img/galeria-gatos-02.jpg" aria-label="Ampliar foto: O melhor lugar para uma pausa">
+              <img src="assets/img/galeria-gatos-02.jpg" width="720" height="480" alt="Gato descansando em um lugar confortável" loading="lazy" decoding="async">
+            </a>
+            <figcaption>O melhor lugar para uma pausa</figcaption>
+          </figure>
+          <figure class="foto">
+            <a class="foto__link" href="assets/img/galeria-gatos-03.jpg" aria-label="Ampliar foto: Curiosidade no ritmo de cada gato">
+              <img src="assets/img/galeria-gatos-03.jpg" width="720" height="480" alt="Gato curioso em ambiente iluminado" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Curiosidade no ritmo de cada gato</figcaption>
+          </figure>
+          <figure class="foto">
+            <a class="foto__link" href="assets/img/galeria-gatos-04.jpg" aria-label="Ampliar foto: Conforto para relaxar sem pressa">
+              <img src="assets/img/galeria-gatos-04.jpg" width="720" height="480" alt="Gato relaxando tranquilamente" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Conforto para relaxar sem pressa</figcaption>
+          </figure>
+        </div>
+        <p class="galeria__credito">Fotos: <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash</a>.</p>
+        <p class="galeria__outra"><a class="btn btn--contorno" href="galeria-caes.html">Ver galeria de cães</a></p>
+      </div>
+    </section>
+
+    <!-- Seção 3: Cuidados relacionados -->
+    <section class="secao secao--branca" id="cuidados" aria-labelledby="titulo-cuidados">
+      <div class="container">
+        <h2 class="secao__titulo" id="titulo-cuidados">Cuidados que combinam com cada gato</h2>
+        <div class="grade grade--3">
+          <article class="cartao">
+            <h3>Brincar todo dia</h3>
+            <p>Brinquedos interativos para gastar energia.</p>
+            <a href="produtos.html#vitrine">Ver produtos</a>
+          </article>
+          <article class="cartao">
+            <h3>Descanso macio</h3>
+            <p>Camas e mantas para as sonecas.</p>
+            <a href="produtos.html#vitrine">Ver conforto</a>
+          </article>
+          <article class="cartao">
+            <h3>Saúde em dia</h3>
+            <p>Consultas e vacinação com hora marcada.</p>
+            <a href="servicos.html#veterinarios">Ver serviços veterinários</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 4: Chamada final -->
+    <section class="chamada" aria-labelledby="titulo-chamada">
+      <div class="container chamada__conteudo">
+        <div>
+          <h2 id="titulo-chamada">Quer ver o seu pet por aqui?</h2>
+          <p>Marque um horário e venha nos conhecer.</p>
+        </div>
+        <a class="btn btn--primario" href="servicos.html#agendar">Agendar horário</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Visualizador de fotos -->
+  <dialog class="site-modal visualizador" id="visualizador" aria-label="Visualizador de fotos">
+    <div class="visualizador__topo">
+      <p class="visualizador__contador" id="visualizador-contador"></p>
+      <button class="site-modal__fechar" type="button" id="visualizador-fechar" aria-label="Fechar visualizador">&times;</button>
+    </div>
+    <figure>
+      <img id="visualizador-imagem" src="" alt="">
+      <figcaption id="visualizador-legenda"></figcaption>
+    </figure>
+    <div class="visualizador__nav">
+      <button class="btn btn--contorno" type="button" id="visualizador-anterior">Anterior</button>
+      <button class="btn btn--contorno" type="button" id="visualizador-proxima">Próxima</button>
+    </div>
+  </dialog>
+
+  <!-- Rodapé: se o rodapé do index.html tiver mais blocos (mapa, redes), copie-o para cá. -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grade">
+        <div class="site-footer__marca">
+          <a class="logo logo--rodape" href="index.html" aria-label="PetNac, página inicial"><span class="logo__marca" aria-hidden="true">P</span>Pet<span class="logo__nac">Nac</span></a>
+          <p>Carinho em cada detalhe.</p>
+        </div>
+        <nav class="site-footer__bloco" aria-label="Rodapé">
+          <h2 class="site-footer__titulo">Navegue</h2>
+          <p><a href="produtos.html">Produtos</a></p>
+          <p><a href="servicos.html">Serviços</a></p>
+          <p><a href="blog.html">Dicas</a></p>
+          <p><a href="index.html#sobre">Sobre nós</a></p>
+        </nav>
+      </div>
+      <div class="site-footer__base">
+        <p>&copy; 2026 PetNac. Projeto acadêmico, UNISENAC.</p>
+        <p>Imagens e textos de exemplo, com créditos no código-fonte.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

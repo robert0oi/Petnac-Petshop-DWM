@@ -1,0 +1,41 @@
+/* PetNac | galeria.css
+   Páginas de galeria (cães e gatos): grade de fotos e visualizador ampliado.
+   Depende de base.css e paginas-internas.css.
+   Breakpoints (definidos pelo conteúdo):
+   - 36em: a grade cabe em 2 colunas.
+   - 56em: a grade cabe em 3 colunas e o visualizador ganha as setas ao lado da foto. */
+
+.fotos { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.foto { overflow: hidden; margin: 0; border: 1px solid var(--borda); border-radius: 12px; background: white; }
+.foto__link { display: block; position: relative; }
+.foto__link img { display: block; width: 100%; height: auto; transition: transform .3s ease; }
+.foto__link:hover img { transform: scale(1.03); }
+.foto__link::after { position: absolute; right: 10px; bottom: 10px; padding: 4px 12px; border-radius: 20px; background: rgba(0, 35, 63, .85); color: white; content: "Ampliar"; font-size: 13px; font-weight: 600; opacity: 0; transition: opacity .2s ease; }
+.foto__link:hover::after, .foto__link:focus::after { opacity: 1; }
+.foto figcaption { padding: 12px 14px; font-size: 14px; }
+.galeria__credito { margin: 16px 0 0; color: var(--cinza); font-size: 14px; text-align: right; }
+.galeria__outra { margin-top: 24px; }
+
+/* Visualizador (dialog) */
+.visualizador { width: min(94vw, 900px); max-width: 900px; padding: 16px; }
+.visualizador__topo { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.visualizador__contador { margin: 0; color: var(--cinza); font-size: 14px; }
+.visualizador figure { margin: 0; }
+.visualizador img { display: block; width: 100%; height: auto; max-height: 65vh; border-radius: 12px; object-fit: contain; background: #F1F5F9; }
+.visualizador figcaption { margin-top: 10px; color: var(--texto); }
+.visualizador__nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 12px; }
+.visualizador__nav .btn { padding: 8px 20px; }
+.visualizador button:focus { outline: 3px solid var(--laranja); }
+
+@media (prefers-reduced-motion: reduce) {
+  .foto__link img, .foto__link::after { transition: none; }
+  .foto__link:hover img { transform: none; }
+}
+
+@media (min-width: 36em) {
+  .fotos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 56em) {
+  .fotos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
