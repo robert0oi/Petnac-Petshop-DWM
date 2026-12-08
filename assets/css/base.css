@@ -65,7 +65,6 @@ a:focus, button:focus, input:focus, select:focus, textarea:focus, summary:focus 
 .site-nav__list a:hover, .site-nav__list summary:hover, .site-nav__sub[open] > summary { background: #EAF3FA; color: var(--azul-escuro); }
 .site-nav__list a[aria-current="page"] { background: #EAF3FA; color: var(--azul-escuro); font-weight: 600; }
 .site-nav__sub summary { list-style: none; }
-.site-nav__sub summary::-webkit-details-marker { display: none; }
 .site-nav__sub summary::after { display: inline-block; width: 6px; height: 6px; margin: 0 0 3px 8px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; content: ""; transform: rotate(45deg); transition: transform .2s ease; }
 .site-nav__sub[open] summary::after { margin-bottom: 0; transform: rotate(225deg); }
 .site-nav__sub ul { margin: 0 0 8px 12px; padding-left: 10px; border-left: 2px solid var(--borda); }
