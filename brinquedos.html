@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brinquedos e acessórios | PetNac</title>
+  <meta name="description" content="Mordedores, brinquedos interativos, brinquedos para gatos, guias e peitorais. Veja as opções da PetNac.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Poppins:wght@600;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/loja.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/validacao.js" defer></script>
+  <script src="assets/js/loja.js" defer></script>
+</head>
+<body class="pagina--brinquedos">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a class="logo" href="index.html" aria-label="PetNac, página inicial">
+        <span class="logo__marca" aria-hidden="true">P</span>Pet<span class="logo__nac">Nac</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="site-nav" id="menu" aria-label="Principal">
+        <ul class="site-nav__list">
+          <li>
+            <details class="site-nav__sub">
+              <summary>Loja</summary>
+              <ul>
+                <li><a href="index.html#produtos">Produtos</a></li>
+                <li><a href="alimentacao.html">Alimentação</a></li>
+                <li><a href="conforto.html">Camas e conforto</a></li>
+                <li><a href="brinquedos.html" aria-current="page">Brinquedos e acessórios</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details class="site-nav__sub">
+              <summary>Serviços</summary>
+              <ul>
+                <li><a href="index.html#banho-tosa">Banho &amp; Tosa</a></li>
+                <li><a href="index.html#veterinarios">Serviços veterinários</a></li>
+                <li><a href="index.html#contato" aria-haspopup="dialog" aria-controls="contato-modal">Fale com a equipe</a></li>
+              </ul>
+            </details>
+          </li>
+          <li>
+            <details class="site-nav__sub">
+              <summary>Galeria</summary>
+              <ul>
+                <li><a href="index.html#galeria-caes">Cães</a></li>
+                <li><a href="index.html#galeria-gatos">Gatos</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="index.html#newsletter">Dicas &amp; newsletter</a></li>
+          <li><a href="index.html#sobre">Sobre nós</a></li>
+          <li><a href="index.html#avaliacoes">Avaliações</a></li>
+        </ul>
+        <a class="btn btn--cta" href="index.html#contato" aria-haspopup="dialog" aria-controls="contato-modal">Fale com a equipe</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <section class="pagina-hero pagina-hero--brinquedos" id="inicio" aria-labelledby="titulo-pagina">
+      <div class="container">
+        <nav class="migalhas" aria-label="Você está aqui">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="index.html#produtos">Produtos</a></li>
+            <li aria-current="page">Brinquedos e acessórios</li>
+          </ol>
+        </nav>
+        <p class="pagina-hero__selo">Diversão garantida</p>
+        <h1 class="pagina-hero__titulo" id="titulo-pagina">Brinquedos e acessórios para brincar e passear</h1>
+        <p class="pagina-hero__texto">Mordedores, brinquedos interativos, guias e peitorais para enriquecer os momentos juntos e deixar o passeio mais seguro.</p>
+        <div class="pagina-hero__acoes">
+          <a class="btn btn--cta" href="index.html#contato" aria-haspopup="dialog" aria-controls="contato-modal">Falar com a equipe</a>
+          <a class="btn btn--contorno" href="#catalogo">Ver opções</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container catalogo-secao" id="catalogo" aria-labelledby="titulo-catalogo">
+      <h2 id="titulo-catalogo">Escolha a brincadeira</h2>
+      <p class="catalogo-secao__intro">Filtre por tipo de brincadeira. Prefira sempre brinquedos do tamanho certo para o seu pet.</p>
+      <div class="loja-filtros" role="group" aria-label="Filtrar itens">
+          <button class="loja-filtro" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button class="loja-filtro" type="button" data-filtro="mordedores" aria-pressed="false">Mordedores</button>
+          <button class="loja-filtro" type="button" data-filtro="interativos" aria-pressed="false">Interativos</button>
+          <button class="loja-filtro" type="button" data-filtro="gatos" aria-pressed="false">Para gatos</button>
+          <button class="loja-filtro" type="button" data-filtro="passeio" aria-pressed="false">Passeio</button>
+      </div>
+      <p class="loja-status" role="status" aria-live="polite" data-loja-status></p>
+      <ul class="catalogo">
+          <li data-grupo="mordedores">
+            <article class="item">
+              <div class="item__visual">
+                <img src="assets/img/produtos/mordedor-borracha.jpg" width="800" height="800" alt="Conjunto de mordedores de borracha preta: osso, argola e bola com relevos" loading="lazy" decoding="async">
+              </div>
+              <div class="item__corpo">
+                <p class="item__categoria">Mordedores</p>
+                <h3>Mordedor de borracha resistente</h3>
+                <p class="item__texto">Para quem gosta de roer. Ajuda a gastar energia e a aliviar o estresse.</p>
+                <ul class="item__tags"><li>Cães</li><li>Resistente</li></ul>
+                <a class="btn btn--contorno" href="index.html#contato" aria-haspopup="dialog" aria-controls="contato-modal">Perguntar à equipe</a>
+              </div>
+            </article>
+          </li>
+          <li data-grupo="mordedores">
+            <article class="item">
+              <div class="item__visual">
+                <img src="assets/img/produtos/corda-algodao.jpg" width="800" height="800" alt="Cão segurando na boca um brinquedo de corda de algodão com bolas nas pontas" loading="lazy" decoding="async">
+              </div>
+              <div class="item__corpo">
+                <p class="item__categoria">Mordedores</p>
+                <h3>Corda de algodão</h3>
+                <p class="item__texto">Boa para cabo de guerra e para limpar os dentes durante a brincadeira.</p>
+                <ul class="item__tags"><li>Cães</li><li>Dentes</li></ul>
+                <a class="btn btn--contorno" href="index.html#contato" aria-haspopup="dialog" aria-controls="contato-modal">Perguntar à equipe</a>
+              </div>
+            </article>
+          </li>
+          <li data-grupo="interativos">
+            <article class="item">
+              <div class="item__visual">
+                <img src="assets/img/produtos/bolinha-petisco.jpg" width="500" height="500" alt="Bola transparente que libera petiscos, com biscoitos ao redor" loading="lazy" decoding="async">
+              </div>
+              <div class="item__corpo">
+                <p class="item__categoria">Interativos</p>
+                <h3>Bolinha com petisco</h3>
+                <p class="item__texto">Libera petiscos conforme o pet brinca e estimula o raciocínio.</p>
+                <ul class="item__tags"><li>Cães</li><li>Estímulo</li></ul>
+                <a class="btn btn--contorno" href="index.html#contato" aria-haspopup="dialog" aria-controls="contato-modal">Perguntar à equipe</a>
+              </div>
+            </article>
+          </li>
+          <li data-grupo="interativos">
+            <article class="item">
+              <div class="item__visual">
+                <img src="assets/img/produtos/tapete-farejar.jpg" width="800" height="800" alt="Tapete de farejar colorido em formato de flor com um filhote preto deitado no centro" loading="lazy" decoding="async">
+              </div>
+              <div class="item__corpo">
+                <p class="item__categoria">Interativos</p>
+                <h3>Tapete de farejar</h3>
+                <p class="item__texto">Esconda petiscos e deixe o pet usar o faro para encontrá-los.</p>
+                <ul class="item__tags"><li>Cães</li><li>Gatos</li></ul>
+                <a class="btn btn--contorno" href="index.html#contato" aria-haspopup="dialog" aria-controls="contato-modal">Perguntar à equipe</a>
+              </div>
+            </article>
+          </li>
+          <li data-grupo="interativos">
+            <article class="item">
+              <div class="item__visual">
+                <img src="assets/img/produtos/puxador-ventosa.jpg" width="800" height="800" alt="Brinquedo de corda com ventosa e bola, ao lado de um cão border collie" loading="lazy" decoding="async">
+              </div>
+              <div class="item__corpo">
+                <p class="item__categoria">Interativos</p>
+                <h3>Brinquedo de puxar com ventosa</h3>
+                <p class="item__texto">Fixa no piso e aguenta o cabo de guerra mesmo quando você não pode brincar junto.</p>
+                <ul class="item__tags"><li>Cães</li><li>Interativo</li></ul>
+                <a class="btn btn--contorno" href="index.html#contato" aria-haspopup="dialog" aria-controls="contato-modal">Perguntar à equipe</a>
+              </div>
+            </article>
+          </li>
+          <li data-grupo="gatos">
+            <article class="item">
+              <div class="item__visual">
+                <img src="assets/img/produtos/pista-mola.jpg" width="800" height="800" alt="Brinquedo de madeira com pista de bolinhas e mola com pompom, usado por dois gatos" loading="lazy" decoding="async">
+              </div>
+              <div class="item__corpo">
+                <p class="item__categoria">Para gatos</p>
+                <h3>Pista de bolinhas com mola</h3>
+                <p class="item__texto">Bolinhas que giram na pista e uma mola com pompom no topo para a caça não ter fim.</p>
+                <ul class="item__tags"><li>Gatos</li><li>Interativo</li></ul>
+                <a class="btn btn--contorno" href="index.html#contato" aria-haspopup="dialog" aria-controls="contato-modal">Perguntar à equipe</a>
+              </div>
+            </article>
+          </li>
+          <li data-grupo="gatos">
+            <article class="item">
+              <div class="item__visual">
+                <img src="assets/img/produtos/torre-bolinhas.jpg" width="800" height="800" alt="Torre laranja de três níveis com bolinhas coloridas e um gato brincando" loading="lazy" decoding="async">
+              </div>
+              <div class="item__corpo">
+                <p class="item__categoria">Para gatos</p>
+                <h3>Torre de bolinhas giratórias</h3>
+                <p class="item__texto">Três níveis de bolinhas para o gato gastar energia sozinho, sem bagunçar a casa.</p>
+                <ul class="item__tags"><li>Gatos</li><li>Energia</li></ul>
+                <a class="btn btn--contorno" href="index.html#contato" aria-haspopup="dialog" aria-controls="contato-modal">Perguntar à equipe</a>
+              </div>
+            </article>
+          </li>
+          <li data-grupo="passeio">
+            <article class="item">
+              <div class="item__visual">
+                <img src="assets/img/produtos/guia-coleira.jpg" width="678" height="452" alt="Cão dachshund usando peitoral e guia cor-de-rosa durante o passeio" loading="lazy" decoding="async">
+              </div>
+              <div class="item__corpo">
+                <p class="item__categoria">Passeio</p>
+                <h3>Guia e coleira ajustáveis</h3>
+                <p class="item__texto">Regulagem para encaixar bem em cada porte e passeio com segurança.</p>
+                <ul class="item__tags"><li>Cães</li><li>Passeio</li></ul>
+                <a class="btn btn--contorno" href="index.html#contato" aria-haspopup="dialog" aria-controls="contato-modal">Perguntar à equipe</a>
+              </div>
+            </article>
+          </li>
+          <li data-grupo="passeio">
+            <article class="item">
+              <div class="item__visual">
+                <img src="assets/img/produtos/peitoral.jpg" width="800" height="739" alt="Peitoral preto acolchoado com guia, ao lado de um pastor-alemão" loading="lazy" decoding="async">
+              </div>
+              <div class="item__corpo">
+                <p class="item__categoria">Passeio</p>
+                <h3>Peitoral anatômico</h3>
+                <p class="item__texto">Distribui a pressão no corpo e dá mais conforto na caminhada.</p>
+                <ul class="item__tags"><li>Cães</li><li>Gatos</li></ul>
+                <a class="btn btn--contorno" href="index.html#contato" aria-haspopup="dialog" aria-controls="contato-modal">Perguntar à equipe</a>
+              </div>
+            </article>
+          </li>
+      </ul>
+    </section>
+
+    <section class="dicas" aria-labelledby="titulo-dicas">
+      <div class="container">
+        <h2 id="titulo-dicas">Brincadeira com segurança</h2>
+        <ol class="dicas__lista">
+          <li class="dica"><h3>Tamanho certo</h3><p>O brinquedo deve ser grande o bastante para não ser engolido e pequeno o bastante para o pet carregar.</p></li>
+          <li class="dica"><h3>Supervisione</h3><p>Acompanhe a brincadeira, principalmente com mordedores e cordas, e guarde os brinquedos depois.</p></li>
+          <li class="dica"><h3>Troque quando estragar</h3><p>Brinquedos rachados ou soltando pedaços devem ser descartados para evitar acidentes.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="container outras" aria-labelledby="titulo-outras">
+      <h2 id="titulo-outras">Veja também</h2>
+      <ul class="outras__lista">
+          <li><a class="outra" href="alimentacao.html"><strong>Alimentação</strong><span>Rações, petiscos e alimentos úmidos.</span></a></li>
+          <li><a class="outra" href="conforto.html"><strong>Camas e conforto</strong><span>Caminhas, mantas e tocas para o descanso.</span></a></li>
+      </ul>
+    </section>
+
+    <section class="chamada" aria-labelledby="titulo-chamada">
+      <div class="container chamada__conteudo">
+        <div>
+          <h2 id="titulo-chamada">Quer ajuda para escolher?</h2>
+          <p>Fale com a equipe e descubra o brinquedo ideal para o porte e a personalidade do seu pet.</p>
+        </div>
+        <a class="btn btn--cta" href="index.html#contato" aria-haspopup="dialog" aria-controls="contato-modal">Conversar com a equipe</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container site-footer__grade">
+
+      <section class="site-footer__bloco site-footer__newsletter" id="newsletter" aria-labelledby="titulo-newsletter">
+        <p class="site-footer__newsletter-selo">Newsletter</p>
+        <h2 class="site-footer__titulo" id="titulo-newsletter">Receba ofertas exclusivas no seu e-mail</h2>
+        <button class="btn btn--cta newsletter__abrir" type="button" data-newsletter-abrir aria-haspopup="dialog" aria-controls="newsletter-modal">Assinar newsletter</button>
+      </section>
+
+      <div class="site-footer__bloco">
+        <h2 class="site-footer__titulo">Visite a loja</h2>
+        <address>Rua das Patinhas, 120, Centro</address>
+        <p>Segunda a sábado, das 9h às 19h</p>
+        <p><a href="tel:+551140042020">(11) 4004-2020</a><br><a href="mailto:contato@petnac.com.br">contato@petnac.com.br</a></p>
+        <div class="mapa" data-mapa="https://www.openstreetmap.org/export/embed.html?bbox=-51.2300%2C-30.0450%2C-51.2100%2C-30.0250&amp;layer=mapnik&amp;marker=-30.0350%2C-51.2200">
+          <button class="btn btn--contorno" type="button">Ver mapa da loja</button>
+        </div>
+      </div>
+
+      <div class="site-footer__marca">
+        <p class="logo logo--rodape"><span class="logo__marca" aria-hidden="true">P</span>Pet<span class="logo__nac">Nac</span></p>
+        <p>Cuidado de verdade para quem transforma qualquer casa em lar.</p>
+        <h2 class="site-footer__titulo">Siga a PetNac</h2>
+        <ul class="redes">
+          <li>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
+                <circle cx="18" cy="6" r="1" fill="currentColor"></circle>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"></circle>
+                <path d="M13.5 20v-7h2.3l.4-2.8h-2.7V8.4c0-.8.3-1.3 1.4-1.3h1.4V4.6c-.7-.1-1.4-.2-2.1-.2-2.2 0-3.7 1.3-3.7 3.8v2h-2.4V13h2.4v7z" fill="currentColor"></path>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                <path d="M20 11.6a8 8 0 0 1-11.8 7l-4.2 1.1 1.1-4.1A8 8 0 1 1 20 11.6Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+                <path d="M9 8.5c.3-.4.5-.4.7-.4h.4c.2 0 .3.1.4.4l.6 1.5c.1.2 0 .4-.1.5l-.5.6c-.1.1-.1.3 0 .4.3.5.8 1 1.3 1.3.5.3.8.4 1 .3l.6-.7c.1-.2.3-.2.5-.1l1.5.7c.2.1.3.2.3.4 0 .3-.2 1-.7 1.3-.5.4-1 .5-1.6.4-.5-.1-1.3-.4-2.3-1.1-1.1-.8-1.8-1.7-2.1-2.2-.3-.5-.6-1.2-.5-1.8 0-.6.3-1 .5-1.3Z" fill="currentColor"></path>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                <rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                <path d="m10 9 5 3-5 3z" fill="currentColor"></path>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="container site-footer__base">
+      <p>&copy; 2026 PetNac. Projeto acadêmico do Senac. Pet feliz, humano feliz.</p>
+      <a class="topo" href="#inicio">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <dialog class="site-modal contato-modal" id="contato-modal" aria-labelledby="contato-modal-titulo" aria-describedby="contato-modal-texto">
+    <div class="site-modal__cabecalho">
+      <p class="site-modal__selo">Atendimento PetNac</p>
+      <button class="site-modal__fechar" type="button" data-contato-fechar aria-label="Fechar janela">&times;</button>
+    </div>
+    <h2 class="site-modal__titulo" id="contato-modal-titulo">Fale com a gente</h2>
+    <p class="site-modal__texto" id="contato-modal-texto">Preencha os dados e nossa equipe responderá em até 1 dia útil.</p>
+    <form class="form contato__formulario" action="#" method="post" novalidate data-validar data-sucesso="Mensagem enviada. Respondemos em até 1 dia útil.">
+      <div class="campo">
+        <label for="contato-nome">Nome</label>
+        <input id="contato-nome" name="nome" type="text" autocomplete="name" required minlength="3">
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-email">E-mail</label>
+        <input id="contato-email" name="email" type="email" autocomplete="email" required>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-telefone">Telefone</label>
+        <input id="contato-telefone" name="telefone" type="tel" autocomplete="tel" required>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-pet">Nome do pet</label>
+        <input id="contato-pet" name="pet" type="text" required minlength="2">
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-tipo-pet">Tipo de pet (opcional)</label>
+        <select id="contato-tipo-pet" name="tipo-pet">
+          <option value="">Selecione</option>
+          <option value="cao">Cão</option>
+          <option value="gato">Gato</option>
+          <option value="outro">Outro</option>
+        </select>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-retorno">Como prefere receber retorno? (opcional)</label>
+        <select id="contato-retorno" name="canal-retorno">
+          <option value="">Sem preferência</option>
+          <option value="telefone">Telefone</option>
+          <option value="email">E-mail</option>
+          <option value="whatsapp">WhatsApp</option>
+        </select>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-horario">Melhor horário para retorno? (opcional)</label>
+        <select id="contato-horario" name="horario-retorno">
+          <option value="">Sem preferência</option>
+          <option value="manha">Manhã</option>
+          <option value="tarde">Tarde</option>
+          <option value="noite">Noite</option>
+        </select>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-assunto">Assunto</label>
+        <select id="contato-assunto" name="assunto" required>
+          <option value="">Como podemos ajudar?</option>
+          <option>Dúvidas sobre produtos</option>
+          <option>Banho e tosa</option>
+          <option>Consultas e vacinas</option>
+          <option>Outro assunto</option>
+        </select>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <div class="campo">
+        <label for="contato-mensagem">Mensagem</label>
+        <textarea id="contato-mensagem" name="mensagem" rows="4" required minlength="10"></textarea>
+        <span class="campo__erro" data-erro></span>
+      </div>
+      <button class="btn btn--cta" type="submit">Enviar mensagem</button>
+      <p class="form__retorno" role="status" data-retorno></p>
+    </form>
+  </dialog>
+
+  <dialog class="site-modal newsletter-modal" id="newsletter-modal" aria-labelledby="newsletter-modal-titulo" aria-describedby="newsletter-modal-texto">
+    <div class="site-modal__cabecalho">
+      <p class="site-modal__selo">Newsletter</p>
+      <button class="site-modal__fechar" type="button" data-newsletter-fechar aria-label="Fechar janela">&times;</button>
+    </div>
+    <h2 class="site-modal__titulo" id="newsletter-modal-titulo">Receba ofertas exclusivas</h2>
+    <p class="site-modal__texto" id="newsletter-modal-texto">Informe seu e-mail para receber novidades e ofertas da PetNac.</p>
+    <form class="form newsletter__formulario" action="#" method="post" novalidate data-validar data-sucesso="Inscrição feita. Confira seu e-mail.">
+      <div class="newsletter__linha">
+        <div class="campo newsletter__campo-email">
+          <label class="newsletter__label-visivel" for="news-email">E-mail</label>
+          <input id="news-email" name="email" type="email" autocomplete="email" placeholder="E-mail" required>
+          <span class="campo__erro" data-erro></span>
+        </div>
+        <button class="newsletter__enviar" type="submit" aria-label="Quero receber a newsletter"><span aria-hidden="true">&#8594;</span></button>
+      </div>
+      <p class="form__retorno" role="status" data-retorno></p>
+    </form>
+  </dialog>
+</body>
+</html>
