@@ -7,8 +7,8 @@
 
 /* Destaque */
 .destaque { display: grid; overflow: hidden; border: 1px solid var(--borda); border-radius: 12px; background: white; }
-.destaque__visual { overflow: hidden; min-height: 160px; background: linear-gradient(135deg, var(--azul-escuro), var(--azul)); }
-.destaque__visual img { display: block; width: 100%; height: 100%; min-height: 200px; object-fit: cover; }
+.destaque__visual { margin: 0; overflow: hidden; aspect-ratio: 16 / 9; background: linear-gradient(135deg, var(--azul-escuro), var(--azul)); }
+.destaque__visual img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .destaque__corpo { padding: 24px 20px; }
 .destaque__corpo h3 { margin: 8px 0; color: var(--azul-escuro); font-size: 26px; }
 .destaque__corpo p { color: var(--cinza); }
@@ -27,8 +27,8 @@
 /* Cartões de dicas */
 .post { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--borda); border-radius: 12px; background: white; }
 .post[hidden] { display: none; }
-.post__visual { overflow: hidden; min-height: 90px; background: var(--azul); }
-.post__visual img { display: block; width: 100%; height: 170px; object-fit: cover; }
+.post__visual { margin: 0; overflow: hidden; height: 180px; background: var(--azul); }
+.post__visual img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .post__visual--alimentacao { background: linear-gradient(135deg, #9A5200, var(--laranja)); }
 .post__visual--saude { background: linear-gradient(135deg, #1F6F4A, #3DA877); }
 .post__visual--comportamento { background: linear-gradient(135deg, #5B3F8C, #8A6BC4); }
@@ -55,14 +55,14 @@
 .newsletter-bloco .form__retorno:empty { display: none; }
 
 @media (min-width: 36em) {
-  .ferramentas { grid-template-columns: 2fr 1fr; align-items: end; }
+  .ferramentas { grid-template-columns: minmax(0, 480px); }
   .blog__lista { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (min-width: 56em) {
-  .destaque { grid-template-columns: 1fr 1fr; }
-  .destaque__visual { min-height: 100%; }
+  .destaque { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .destaque__visual { aspect-ratio: auto; min-height: 280px; height: 100%; }
   .destaque__corpo { align-self: center; padding: 32px; }
   .blog__lista { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .newsletter-bloco { grid-template-columns: 1fr 1fr; align-items: center; padding: 32px; }
+  .newsletter-bloco { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 32px; padding: 32px; }
 }

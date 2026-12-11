@@ -127,7 +127,7 @@ com erro.
 
 - Imagens redimensionadas e recomprimidas antes de entrar no projeto
 - `loading="lazy"` e `decoding="async"` nas imagens fora da primeira tela
-- `width` e `height` declarados em cada imagem, para a página não "pular" ao carregar
+- Dimensões e proporções das imagens (`width`, `height` e `aspect-ratio`) controladas no CSS, mantendo o HTML limpo e evitando saltos de layout
 - Scripts com `defer`, para não travar a exibição da página
 - `preconnect` para o Google Fonts e `display=swap` nas fontes
 - CSS dividido por área, para cada página baixar só o que usa

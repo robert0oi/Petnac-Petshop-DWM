@@ -3,14 +3,15 @@
    Depende das variáveis e componentes de base.css.
    Mobile first: o CSS comum vale para o celular e as media queries só ampliam.
    Breakpoints (definidos pelo conteúdo):
-   - 36em: cartões e passos cabem em 2 colunas.
-   - 56em: cartões cabem em 3 ou 4 colunas com texto legível. */
+   - 36em: grades de 2 ou 4 cartões cabem em 2 colunas sem card órfão.
+   - 48em: grades de 3 cartões vão direto para 3 colunas.
+   - 56em: grades de 4 cartões cabem em 4 colunas com texto legível. */
 
-section[id], article[id] { scroll-margin-top: 6rem; }
+section[id], nav[id], article[id] { scroll-margin-top: 6rem; }
 
 /* Cabeçalho da página */
 .pagina-topo { padding: 36px 0 40px; background: linear-gradient(135deg, var(--azul-escuro), var(--azul)); color: white; }
-.pagina-topo__titulo { margin: 8px 0; font-size: 34px; color: white; }
+.pagina-topo__titulo { margin: 8px 0; font-size: clamp(1.875rem, 4.5vw, 2.75rem); color: white; }
 .pagina-topo__texto { max-width: 620px; margin: 0; color: #E6EDF5; font-size: 18px; }
 .migalhas ol { display: flex; flex-wrap: wrap; gap: 4px 8px; font-size: 14px; }
 .migalhas li + li::before { margin-right: 8px; content: "/"; color: #9FB8D1; }
@@ -60,12 +61,14 @@ section[id], article[id] { scroll-margin-top: 6rem; }
 }
 
 @media (min-width: 36em) {
-  .pagina-topo__titulo { font-size: 44px; }
-  .grade--2, .grade--3, .grade--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grade--2, .grade--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .chamada__conteudo { flex-direction: row; align-items: center; justify-content: space-between; }
 }
 
-@media (min-width: 56em) {
+@media (min-width: 48em) {
   .grade--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 56em) {
   .grade--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }

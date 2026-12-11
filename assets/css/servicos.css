@@ -43,5 +43,7 @@
 
 @media (min-width: 56em) {
   .passos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .agendamento { grid-template-columns: 2fr 1fr; align-items: start; }
+  .passo { padding: 68px 20px 20px; }
+  .passo::before { top: 20px; left: 20px; }
+  .agendamento { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; }
 }

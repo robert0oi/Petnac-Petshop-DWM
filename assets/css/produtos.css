@@ -1,8 +1,8 @@
 /* PetNac | produtos.css
    Estilos exclusivos da página de produtos: vitrine, ferramentas e abas.
    Breakpoints (definidos pelo conteúdo):
-   - 36em: a vitrine cabe em 2 colunas e as ferramentas ficam lado a lado.
-   - 56em: a vitrine cabe em 3 colunas. */
+   - 36em: ferramentas ficam lado a lado.
+   - 48em: a vitrine (9 itens) vai direto para 3 colunas sem card órfão. */
 
 /* Ferramentas da vitrine */
 .ferramentas { display: grid; gap: 12px; margin-bottom: 16px; }
@@ -14,8 +14,8 @@
 /* Cartão de produto */
 .produto { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--borda); border-radius: 12px; background: white; }
 .produto[hidden] { display: none; }
-.produto__visual { position: relative; display: flex; flex: 0 0 auto; height: 190px; align-items: center; justify-content: center; padding: 14px; background: white; border-bottom: 1px solid var(--borda); }
-.produto__visual img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; }
+.produto__visual { position: relative; display: flex; flex: 0 0 auto; height: 190px; margin: 0; align-items: center; justify-content: center; padding: 14px; background: white; border-bottom: 1px solid var(--borda); }
+.produto__visual img { display: block; width: 100%; height: 100%; object-fit: contain; }
 /* A cor da categoria saiu do fundo e foi para a etiqueta, para a foto aparecer inteira. */
 .produto__categoria { position: absolute; left: 12px; bottom: 12px; margin: 0; padding: 3px 12px; border-radius: 20px; background: var(--azul); color: white; font-size: 13px; font-weight: 600; }
 .produto__visual--alimentacao .produto__categoria { background: linear-gradient(135deg, #9A5200, var(--laranja)); color: var(--texto); }
@@ -41,10 +41,9 @@
 .abas__painel li::before { position: absolute; left: 0; color: var(--azul); content: "✓"; }
 
 @media (min-width: 36em) {
-  .ferramentas { grid-template-columns: 2fr 1fr; align-items: end; }
-  .vitrine { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ferramentas { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: end; }
 }
 
-@media (min-width: 56em) {
+@media (min-width: 48em) {
   .vitrine { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
